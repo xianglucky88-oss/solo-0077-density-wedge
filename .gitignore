@@ -1,0 +1,17 @@
+/build/
+/dist/
+/node_modules/
+/coverage/
+.env
+.env.*
+.envrc
+.direnv/
+!.env.example
+!.env.sample
+!.env.template
+!.env.*.example
+!.env.*.sample
+!.env.*.template
+*.prof
+*.log
+.DS_Store

@@ -1,0 +1,174 @@
+{
+  "name": "solo-0077-density-wedge",
+  "product_title": "胶片阶梯密度校正台",
+  "project_shape": "fullstack",
+  "modules": [
+    {
+      "id": "internal/film/calibration.go",
+      "path": "internal/film/calibration.go",
+      "symbols": [
+        "calibrate"
+      ]
+    },
+    {
+      "id": "internal/film/confidence.go",
+      "path": "internal/film/confidence.go",
+      "symbols": [
+        "combined"
+      ]
+    },
+    {
+      "id": "internal/film/density.go",
+      "path": "internal/film/density.go",
+      "symbols": [
+        "densities"
+      ]
+    },
+    {
+      "id": "internal/film/fit.go",
+      "path": "internal/film/fit.go",
+      "symbols": [
+        "fit",
+        "lookup"
+      ]
+    },
+    {
+      "id": "internal/film/images.go",
+      "path": "internal/film/images.go",
+      "symbols": [
+        "encode"
+      ]
+    },
+    {
+      "id": "internal/film/invert.go",
+      "path": "internal/film/invert.go",
+      "symbols": [
+        "invert"
+      ]
+    },
+    {
+      "id": "internal/film/patch.go",
+      "path": "internal/film/patch.go",
+      "symbols": [
+        "patch"
+      ]
+    },
+    {
+      "id": "internal/film/pixel.go",
+      "path": "internal/film/pixel.go",
+      "symbols": [
+        "asImage",
+        "evaluate"
+      ]
+    },
+    {
+      "id": "internal/film/validate.go",
+      "path": "internal/film/validate.go",
+      "symbols": [
+        "validate"
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "id": "curve",
+      "name": "采片基与曝光阶",
+      "entry": "输入同帧阶梯",
+      "success": "各通道从片基归一化密度建立曝光标尺",
+      "failure": "阶梯排序与密度关系相悖时无法定标",
+      "verification": "./build/workbench -check curve",
+      "steps": [
+        "internal/film/patch.go (patch)",
+        "internal/film/calibration.go (calibrate)",
+        "internal/film/density.go (densities)",
+        "internal/film/fit.go (fit)"
+      ],
+      "module_ids": [
+        "internal/film/patch.go",
+        "internal/film/calibration.go",
+        "internal/film/density.go",
+        "internal/film/fit.go"
+      ]
+    },
+    {
+      "id": "holdout",
+      "name": "独立留验",
+      "entry": "查看留验阶曝光残差",
+      "success": "留验不参与拟合且能单独报告停数误差",
+      "failure": "用全部阶拟合会掩盖留验偏差",
+      "verification": "./build/workbench -check holdout",
+      "steps": [
+        "internal/film/calibration.go (calibrate)",
+        "internal/film/fit.go (lookup)",
+        "internal/film/patch.go (patch)"
+      ],
+      "module_ids": [
+        "internal/film/calibration.go",
+        "internal/film/fit.go",
+        "internal/film/patch.go"
+      ]
+    },
+    {
+      "id": "evidence",
+      "name": "逐像素报告逆解证据",
+      "entry": "切换证据图",
+      "success": "触界、外推和可信像素分类与报告计数一致",
+      "failure": "触界或界外像素不会被计入可信",
+      "verification": "./build/workbench -check evidence",
+      "steps": [
+        "internal/film/invert.go (invert)",
+        "internal/film/pixel.go (evaluate)",
+        "internal/film/confidence.go (combined)"
+      ],
+      "module_ids": [
+        "internal/film/invert.go",
+        "internal/film/pixel.go",
+        "internal/film/confidence.go"
+      ]
+    },
+    {
+      "id": "export",
+      "name": "导出曝光预览",
+      "entry": "下载曝光图层",
+      "success": "输出为目标裁切尺寸的 16 位 PNG",
+      "failure": "位深或场景原点改变会影响交付图",
+      "verification": "./build/workbench -check export",
+      "steps": [
+        "internal/film/invert.go (invert)",
+        "internal/film/pixel.go (asImage)",
+        "internal/film/images.go (encode)"
+      ],
+      "module_ids": [
+        "internal/film/invert.go",
+        "internal/film/pixel.go",
+        "internal/film/images.go"
+      ]
+    },
+    {
+      "id": "bad-curve",
+      "name": "拦截错误曝光标尺",
+      "entry": "提交反向或重叠条件的阶梯",
+      "success": "给出校验错误，保留上一份已生成结果",
+      "failure": "逆解不能使用不满足条件的曲线",
+      "verification": "./build/workbench -check bad-curve",
+      "steps": [
+        "internal/film/validate.go (validate)",
+        "internal/film/calibration.go (calibrate)",
+        "internal/film/fit.go (fit)"
+      ],
+      "module_ids": [
+        "internal/film/validate.go",
+        "internal/film/calibration.go",
+        "internal/film/fit.go"
+      ]
+    }
+  ],
+  "complexity": {
+    "mechanisms": [
+      "optical_density",
+      "monotone_inversion",
+      "holdout_verification",
+      "per_pixel_evidence"
+    ]
+  }
+}

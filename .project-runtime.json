@@ -1,0 +1,38 @@
+{
+  "project_shape": "fullstack",
+  "language": "Go + JavaScript",
+  "runtime": "Go >=1.23 and a modern browser",
+  "platforms": [
+    "linux"
+  ],
+  "source_extensions": [
+    ".go",
+    ".js"
+  ],
+  "testing": "deferred",
+  "build_command": "mkdir -p build && CGO_ENABLED=0 go build -o build/workbench ./cmd/workbench",
+  "start_command": "./build/workbench -addr 127.0.0.1:8080",
+  "default_port": 8080,
+  "workflow_checks": [
+    {
+      "workflow_id": "curve",
+      "command": "./build/workbench -check curve"
+    },
+    {
+      "workflow_id": "holdout",
+      "command": "./build/workbench -check holdout"
+    },
+    {
+      "workflow_id": "evidence",
+      "command": "./build/workbench -check evidence"
+    },
+    {
+      "workflow_id": "export",
+      "command": "./build/workbench -check export"
+    },
+    {
+      "workflow_id": "bad-curve",
+      "command": "./build/workbench -check bad-curve"
+    }
+  ]
+}
