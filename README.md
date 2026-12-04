@@ -28,3 +28,33 @@ JSON 的 `scan` 是 Base64 编码的 16 位彩色 PNG。`base` 为片基矩形�
 ```
 
 `-check` 也接受单个工作流名。检查通过生产 HTTP 入口，使用内置确定性数据。详细规则和工作流见 `PROJECT_SPEC.md`。独立测试套件留待后续维护。
+
+## 多扫描竖条纹分离工作流（`realign`）
+
+针对“扫描头固定竖向条纹 + 负片真实竖线 + 同负片整像素平移重扫”的工单，新增独立工作流，核心实现位于 `internal/realign`：
+
+- 模型（逐通道、归一化线性读数）：`q = T(胶片格) + b(原扫描列)`，`T∈[0,1]`；同一组列偏差被片基、阶梯、场景和全部重扫共用。
+- 每条读数带 ±误差区间；触上下限读数只加单侧约束；`rejected` 坏点不进约束图；工单给出的单列各色偏差范围作为 `b` 先验。
+- 区间和约束改写为差分约束，Bellman-Ford 判定可满足性、抽取负环作为“无法共同满足的证据组”，并用 Z 锚点最短路求每个 `T`/`b` 的精确可行区间。
+- 只有双侧证据确定且区间半宽 ≤ 工单 `precision` 的像素判为可信，以区间中点重做片基/阶梯密度校准（复用同一套密度—单调曲线—留验残差规则）与场景逆解；其余像素保留范围，标记 `wide/clip-only/unconstrained`，不得作为可信阶梯或场景读数。
+- 冲突时返回 422 与证据组（读数 id + 实测列偏差 id + 界），服务端保留上一份成功校正，`GET /api/realign/last` 可取回。
+
+HTTP 入口（与原校正台同进程）：
+
+| 方法与路径 | 作用 |
+| --- | --- |
+| `GET /api/realign/sample` | 内置确定性工单（含条纹×窄线首张重合后分离、一处全触底、一组复核孤岛、6 个剔除坏点） |
+| `POST /api/realign` | 提交 `WorkOrder` JSON（结构见 `internal/realign/model.go`），返回区间/校准/逐像素逆解/PNG 图层/Markdown 报告；冲突 422 |
+| `GET /api/realign/last` | 上一份成功校正 |
+| `GET /realign.html` | 多扫描分离台浏览器页面（载入样例、情景表格、图层、工单 JSON 提交、报告下载） |
+
+检查名：`./build/workbench -check realign`（数值断言三个指定情景、校准/留验残差、场景覆盖与 HTTP 入口）和 `./build/workbench -check realign-conflict`（冲突证据组点名 `cf-r1/cf-r2`、422、last 保留）。二者已包含在 `-check all` 中；`go test ./...` 含 `internal/realign` 的单元测试。
+
+命令行直接产出计量报告（内置工单或外部工单）：
+
+```sh
+go run ./cmd/realign-report -outdir reports
+# 或：go run ./cmd/realign-report -wo /path/to/workorder.json -outdir reports
+```
+
+产物：`reports/realign-report.md`（中文报告，含真值对照）、`reports/realign-result.json`（完整结果与 PNG base64）、`reports/realign-conflict.json`（冲突证据组）。

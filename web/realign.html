@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多扫描列偏差分离台 · 胶片密度校正</title>
+<link rel="stylesheet" href="/css/core.css">
+<link rel="stylesheet" href="/css/realign.css">
+<script type="module" src="/js/realign.js"></script>
+</head>
+<body>
+<header>
+  <h1>多扫描竖条纹分离与密度校准台</h1>
+  <nav>
+    <a href="/">返回阶梯校正台</a>
+    <a href="/api/realign/sample" target="_blank">工单 JSON</a>
+  </nav>
+</header>
+
+<p id="status" role="status" aria-live="polite">正在载入内置确定性工单…</p>
+
+<div id="conflict-box" role="alert">
+  <h3>扫描证据冲突：以下证据组无法共同满足，已保留上一份成功校正</h3>
+  <div id="conflict-message"></div>
+  <ul id="conflict-evidence"></ul>
+</div>
+
+<div class="actions">
+  <button id="run-sample" class="primary" type="button">重算内置工单</button>
+  <button id="download-json" type="button" disabled>下载结果 JSON</button>
+  <button id="download-md" type="button" disabled>下载计量报告 MD</button>
+  <span class="muted" id="order-label"></span>
+</div>
+
+<div class="cards" id="cards"></div>
+
+<section>
+  <h2>三个指定情景的逐格结论</h2>
+  <div class="tablewrap">
+    <table id="fixture-table">
+      <thead><tr><th>情景</th><th>胶片格</th><th>通道</th><th>可行 T 区间</th><th>中点</th><th>半宽</th><th>判定</th><th>证据条数</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>扫描头实测列偏差（col 12 条纹与窄线重合列）</h2>
+  <div class="tablewrap">
+    <table id="col12-table">
+      <thead><tr><th>通道</th><th>实测范围</th><th>求解 b 区间</th><th>b 中点</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>片基与阶梯密度校准（仅用精度内可信中点）</h2>
+  <div class="tablewrap">
+    <table id="step-table">
+      <thead><tr><th>阶梯</th><th>记录停数</th><th>类型</th><th>可信格</th><th>T R/G/B</th><th>密度 D R/G/B</th><th>留验残差(停)</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>证据连通分量（复核孤岛识别）</h2>
+  <div class="tablewrap">
+    <table id="component-table">
+      <thead><tr><th>#</th><th>胶片格数</th><th>扫描列</th><th>角色</th><th>读数</th><th>含实测列</th><th>复核孤岛</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>诊断图层（场景裁切）</h2>
+  <div class="images">
+    <figure><img id="img-trans" alt="16 位线性透过率中点图"><figcaption>透过率中点图（仅可信像素；不可信留黑）</figcaption></figure>
+    <figure><img id="img-exp" alt="逐通道曝光逆解图"><figcaption>曝光逆解图（R/G/B 各通道停数映射）</figcaption></figure>
+    <figure><img id="img-ev" alt="证据分类图"><figcaption>证据图：绿可信 / 蓝低密界外 / 橙高密界外 / 红仅触限 / 灰范围未决</figcaption></figure>
+  </div>
+</section>
+
+<details>
+  <summary>提交自己的工单 JSON（同 <code>WorkOrder</code> 结构）</summary>
+  <textarea id="custom-wo" spellcheck="false" placeholder='粘贴工单 JSON 后点击“提交工单求解”。可先从 /api/realign/sample 复制结构。'></textarea>
+  <div class="actions"><button id="run-custom" type="button">提交工单求解</button><span class="muted">冲突时本页保留上一次成功结果的展示。</span></div>
+</details>
+
+<script type="application/json" id="sample-placeholder"></script>
+</body>
+</html>

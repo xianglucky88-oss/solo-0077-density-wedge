@@ -1,0 +1,35 @@
+{
+  "order_id": "solo-conflict-demo",
+  "witness": {
+    "channel": "R",
+    "message": "通道 R 的 4 条约束构成负环",
+    "evidence": [
+      {
+        "kind": "reading",
+        "id": "cf-r2",
+        "detail": "扫描 CF1 列 20→胶片(10,0) R 归一化 0.5600±0.0020 正常"
+      },
+      {
+        "kind": "reading",
+        "id": "cf-r1",
+        "detail": "扫描 CF0 列 10→胶片(10,0) R 归一化 0.5000±0.0020 正常"
+      },
+      {
+        "kind": "deviation",
+        "id": "dev:R:10",
+        "detail": "列 10 R 实测偏差 [+0.0000,+0.0200]"
+      },
+      {
+        "kind": "deviation",
+        "id": "dev:R:20",
+        "detail": "列 20 R 实测偏差 [+0.0000,+0.0200]"
+      }
+    ],
+    "cycle_ids": [
+      "dev:R:10",
+      "dev:R:20",
+      "cf-r2",
+      "cf-r1"
+    ]
+  }
+}

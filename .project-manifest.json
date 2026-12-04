@@ -67,6 +67,65 @@
       "symbols": [
         "validate"
       ]
+    },
+    {
+      "id": "internal/realign/model.go",
+      "path": "internal/realign/model.go",
+      "symbols": [
+        "WorkOrder",
+        "Reading",
+        "ColumnDev",
+        "ConflictError"
+      ]
+    },
+    {
+      "id": "internal/realign/solve.go",
+      "path": "internal/realign/solve.go",
+      "symbols": [
+        "Validate",
+        "solveChannel",
+        "negativeCycle",
+        "evidenceComponents"
+      ]
+    },
+    {
+      "id": "internal/realign/pipeline.go",
+      "path": "internal/realign/pipeline.go",
+      "symbols": [
+        "Solve",
+        "lookupCurve"
+      ]
+    },
+    {
+      "id": "internal/realign/sample.go",
+      "path": "internal/realign/sample.go",
+      "symbols": [
+        "Sample",
+        "SampleWorkOrder",
+        "ConflictWorkOrder"
+      ]
+    },
+    {
+      "id": "internal/realign/report.go",
+      "path": "internal/realign/report.go",
+      "symbols": [
+        "RenderMarkdown"
+      ]
+    },
+    {
+      "id": "internal/product/realign.go",
+      "path": "internal/product/realign.go",
+      "symbols": [
+        "registerRealign",
+        "realignStore"
+      ]
+    },
+    {
+      "id": "cmd/realign-report/main.go",
+      "path": "cmd/realign-report/main.go",
+      "symbols": [
+        "main"
+      ]
     }
   ],
   "workflows": [
@@ -161,6 +220,48 @@
         "internal/film/calibration.go",
         "internal/film/fit.go"
       ]
+    },
+    {
+      "id": "realign",
+      "name": "多扫描列偏差分离与中点重做校准",
+      "entry": "同一负片整像素平移重扫工单（坐标对应、读数误差、剔除坏点、实测列偏差范围）",
+      "success": "逐通道分离随扫描列的加性偏差与随负片的真实透过率；精度内像素用区间中点重做片基/阶梯校准与场景逆解；三情景（条纹×窄线重合后分开、全触底、复核孤岛）分类正确",
+      "failure": "证据区间无法共同满足时给出负环证据组并保留上一份成功校正；未确定像素不得作为可信阶梯或场景读数",
+      "verification": "./build/workbench -check realign",
+      "steps": [
+        "internal/realign/solve.go (solveChannel/negativeCycle)",
+        "internal/realign/pipeline.go (Solve)",
+        "internal/realign/sample.go (Sample)",
+        "internal/product/realign_check.go (realignChecks)"
+      ],
+      "module_ids": [
+        "internal/realign/model.go",
+        "internal/realign/solve.go",
+        "internal/realign/pipeline.go",
+        "internal/realign/sample.go",
+        "internal/realign/report.go",
+        "internal/product/realign.go",
+        "internal/product/realign_check.go"
+      ]
+    },
+    {
+      "id": "realign-conflict",
+      "name": "冲突证据组与上一份校正保留",
+      "entry": "提交互斥的重扫证据工单",
+      "success": "返回 422 与负环证据组（cf-r1/cf-r2/实测列偏差），/api/realign/last 仍为上一份成功结果",
+      "failure": "冲突覆盖成功校正或未点名矛盾证据",
+      "verification": "./build/workbench -check realign-conflict",
+      "steps": [
+        "internal/realign/solve.go (negativeCycle/extractWitness)",
+        "internal/product/realign.go (realignStore)",
+        "internal/product/realign_check.go (realignChecks)"
+      ],
+      "module_ids": [
+        "internal/realign/solve.go",
+        "internal/realign/sample.go",
+        "internal/product/realign.go",
+        "internal/product/realign_check.go"
+      ]
     }
   ],
   "complexity": {
@@ -168,7 +269,10 @@
       "optical_density",
       "monotone_inversion",
       "holdout_verification",
-      "per_pixel_evidence"
+      "per_pixel_evidence",
+      "interval_constraint_separation",
+      "difference_constraint_negative_cycle",
+      "connected_component_island"
     ]
   }
 }

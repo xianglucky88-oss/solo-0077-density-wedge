@@ -9,7 +9,16 @@ import (
 const endpoint = "/api/density-wedge"
 
 func Routes() webkit.Routes {
-	return webkit.Routes{Path: endpoint, BodyLimit: 10 << 20, Sample: func() any { return sample() }, Work: work, Checks: checks()}
+	// 多扫描重扫列偏差分离工作流共享一个“上一份成功校正”存储。
+	realignStore := &realignStore{}
+	return webkit.Routes{
+		Path:      endpoint,
+		BodyLimit: 10 << 20,
+		Sample:    func() any { return sample() },
+		Work:      work,
+		Checks:    mergeChecks(checks(), realignChecks()),
+		Register:  registerRealign(realignStore),
+	}
 }
 func work(w http.ResponseWriter, r *http.Request) {
 	var in film.Input

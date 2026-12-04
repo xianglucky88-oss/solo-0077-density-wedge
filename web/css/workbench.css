@@ -13,6 +13,8 @@ figcaption { margin:.7rem 0; }
 .channel-1 { stroke:#9bc08b; }
 .channel-2 { stroke:#6da8f4; }
 button,select { padding:.42rem .65rem; border:1px solid var(--line); border-radius:.3rem; background:#382b25; color:inherit; }
+a.button-link { display:inline-block; padding:.42rem .65rem; border:1px solid var(--line); border-radius:.3rem; background:#382b25; color:inherit; text-decoration:none; }
+a.button-link:hover { border-color:var(--accent); }
 .import,details { display:block; margin:.6rem 0; }
 #coverage,#status { margin-top:.7rem; }
 @media(max-width:850px) { main { grid-template-columns:1fr; } header { align-items:start; flex-direction:column; } }

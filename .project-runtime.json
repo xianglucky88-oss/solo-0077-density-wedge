@@ -33,6 +33,14 @@
     {
       "workflow_id": "bad-curve",
       "command": "./build/workbench -check bad-curve"
+    },
+    {
+      "workflow_id": "realign",
+      "command": "./build/workbench -check realign"
+    },
+    {
+      "workflow_id": "realign-conflict",
+      "command": "./build/workbench -check realign-conflict"
     }
   ]
 }

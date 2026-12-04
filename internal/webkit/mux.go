@@ -12,6 +12,8 @@ type Routes struct {
 	Sample    func() any
 	Work      http.HandlerFunc
 	Checks    map[string]Check
+	// Register 允许产品层在主路由之外挂载额外端点（如多扫描重扫分离）。
+	Register func(mux *http.ServeMux)
 }
 
 func makeHandler(routes Routes) http.Handler {
@@ -24,5 +26,8 @@ func makeHandler(routes Routes) http.Handler {
 		r.Body = http.MaxBytesReader(w, r.Body, routes.BodyLimit)
 		routes.Work(w, r)
 	})
+	if routes.Register != nil {
+		routes.Register(mux)
+	}
 	return securityHeaders(mux)
 }
