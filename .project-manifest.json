@@ -67,6 +67,53 @@
       "symbols": [
         "validate"
       ]
+    },
+    {
+      "id": "internal/leakaudit/audit.go",
+      "path": "internal/leakaudit/audit.go",
+      "symbols": [
+        "Audit"
+      ]
+    },
+    {
+      "id": "internal/leakaudit/combinations.go",
+      "path": "internal/leakaudit/combinations.go",
+      "symbols": [
+        "evaluate",
+        "contradictions"
+      ]
+    },
+    {
+      "id": "internal/leakaudit/stages.go",
+      "path": "internal/leakaudit/stages.go",
+      "symbols": [
+        "sampleStages",
+        "evaluateHoldouts",
+        "addStageImpacts"
+      ]
+    },
+    {
+      "id": "internal/leakaudit/render.go",
+      "path": "internal/leakaudit/render.go",
+      "symbols": [
+        "renderScene"
+      ]
+    },
+    {
+      "id": "internal/leakaudit/sample.go",
+      "path": "internal/leakaudit/sample.go",
+      "symbols": [
+        "BuildSample",
+        "ConflictSample"
+      ]
+    },
+    {
+      "id": "internal/product/leak.go",
+      "path": "internal/product/leak.go",
+      "symbols": [
+        "leakAuditCheck",
+        "leakConflictCheck"
+      ]
     }
   ],
   "workflows": [
@@ -161,6 +208,47 @@
         "internal/film/calibration.go",
         "internal/film/fit.go"
       ]
+    },
+    {
+      "id": "leak-audit",
+      "name": "夹缝漏光相容审计",
+      "entry": "GET /api/leak-audit/sample 后 POST /api/leak-audit",
+      "success": "保留四个相容组合，H1 因单缝解释面积不足弃用，H2 误差通过并签发可信正片",
+      "failure": "两个异色见证可由单缝或两缝共同解释，稳健取样必须排除任一相容组合可能污染的区域",
+      "verification": "./build/workbench -check leak-audit",
+      "steps": [
+        "internal/leakaudit/combinations.go (evaluate)",
+        "internal/leakaudit/stages.go (sampleStages)",
+        "internal/leakaudit/curve.go (lookupCurve)",
+        "internal/leakaudit/render.go (renderScene)",
+        "internal/product/leak.go (leakAuditCheck)"
+      ],
+      "module_ids": [
+        "internal/leakaudit/audit.go",
+        "internal/leakaudit/combinations.go",
+        "internal/leakaudit/stages.go",
+        "internal/leakaudit/render.go",
+        "internal/product/leak.go"
+      ]
+    },
+    {
+      "id": "leak-conflict",
+      "name": "矛盾见证停止签发",
+      "entry": "提交加入冲突干净见证的漏光审计 JSON",
+      "success": "返回 stopped、零相容组合和不能同时成立的见证证据",
+      "failure": "矛盾证据不得被静默忽略或继续签发正片",
+      "verification": "./build/workbench -check leak-conflict",
+      "steps": [
+        "internal/leakaudit/ConflictSample",
+        "internal/leakaudit/Audit",
+        "internal/leakaudit/contradictions"
+      ],
+      "module_ids": [
+        "internal/leakaudit/sample.go",
+        "internal/leakaudit/audit.go",
+        "internal/leakaudit/combinations.go",
+        "internal/product/leak.go"
+      ]
     }
   ],
   "complexity": {
@@ -168,7 +256,11 @@
       "optical_density",
       "monotone_inversion",
       "holdout_verification",
-      "per_pixel_evidence"
+      "per_pixel_evidence",
+      "constraint_combination_enumeration",
+      "robust_safe_sampling",
+      "spatial_explanation_classification",
+      "contradictory_evidence_stop"
     ]
   }
 }

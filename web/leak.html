@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>透扫夹缝漏光相容审计</title>
+<link rel="stylesheet" href="/css/core.css">
+<link rel="stylesheet" href="/css/workbench.css">
+<link rel="stylesheet" href="/css/leak.css">
+<script type="module" src="/js/leak.js"></script>
+</head>
+<body class="tool leak-page">
+<header>
+  <h1>透扫夹缝漏光相容审计</h1>
+  <div class="actions">
+    <a class="button-link" href="/">返回密度校正台</a>
+    <button id="rerun" type="button">重新运行内置扫描核对</button>
+    <button id="download" type="button">下载审计报告 JSON</button>
+  </div>
+</header>
+<main>
+  <section class="visual">
+    <div id="banner" class="banner" role="status" aria-live="polite">正在载入确定性扫描核对…</div>
+    <figure>
+      <img id="geometry" alt="场景三类夹缝解释污染图">
+      <figcaption>场景原位分类：红色＝所有相容组合都污染；橙色＝仅部分组合污染；深蓝＝所有相容组合都不污染。青圈为落在全部夹缝范围外的片内亮斑。</figcaption>
+    </figure>
+    <div class="image-grid">
+      <figure><img id="exposure" alt="可信正片曝光图"><figcaption>安全拟合与通过留出阶后的曝光逆解</figcaption></figure>
+      <figure><img id="evidence" alt="曝光尺域证据图"><figcaption>绿＝尺内可信；蓝＝低密界外；橙＝高密界外；红＝触扫描界</figcaption></figure>
+      <figure><img id="scan" alt="场景原始透扫裁切"><figcaption>原扫描坐标裁切</figcaption></figure>
+    </div>
+    <p id="scene-counts" class="counts"></p>
+  </section>
+  <section class="details">
+    <h2>见证点硬判</h2>
+    <div id="witnesses" class="scroll"></div>
+    <h2>保留的相容夹缝组合</h2>
+    <div id="combinations" class="scroll"></div>
+    <h2>拟合阶与留出阶取样</h2>
+    <div id="stages" class="scroll"></div>
+    <h2>停止签发原因</h2>
+    <div id="contradictions" class="contradictions"></div>
+  </section>
+</main>
+<output id="status" aria-live="polite"></output>
+</body>
+</html>

@@ -1,0 +1,46 @@
+.button-link {
+  display: inline-block;
+  padding: .42rem .65rem;
+  border: 1px solid var(--line);
+  border-radius: .3rem;
+  background: #382b25;
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.button-link:hover { border-color: var(--accent); }
+.leak-page main { grid-template-columns: minmax(0, 1.15fr) minmax(20rem, 34rem); align-items: start; }
+.leak-page .visual figure { margin-bottom: .9rem; }
+.leak-page #geometry { max-height: 26rem; object-fit: contain; }
+.image-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: .8rem; }
+.image-grid figure { padding: .6rem; background: #171413; border: 1px solid var(--line); }
+.image-grid img { width: 100%; min-height: 6rem; object-fit: contain; image-rendering: pixelated; }
+.image-grid figcaption { font-size: .86rem; color: #d8c3b4; }
+.banner {
+  margin: 0 0 .9rem;
+  padding: .8rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: #28211d;
+  font-weight: 650;
+}
+.banner.issued { background: #1d3b31; border-color: #2c7a5d; color: #bdf5dd; }
+.banner.stopped { background: #4a2028; border-color: #a83a4f; color: #ffd0d6; }
+.banner.unverified { background: #4a351d; border-color: #b9792f; color: #ffe0b0; }
+.counts { color: #e6d2c2; line-height: 1.7; }
+.details h2 { font-size: 1.05rem; margin: 1.1rem 0 .55rem; color: #ffd1a5; }
+.details h2:first-child { margin-top: 0; }
+.details table { font-size: .88rem; }
+.details td, .details th { vertical-align: top; }
+.tag { display: inline-block; padding: .1rem .42rem; border-radius: 999px; font-size: .78rem; white-space: nowrap; }
+.tag-leak { background: #5a2430; color: #ffb3bf; }
+.tag-clean { background: #1f4638; color: #a9f0d2; }
+.tag-ambiguous { background: #493a22; color: #ffd9a0; }
+.tag-ok { background: #1f4638; color: #a9f0d2; }
+.tag-bad { background: #5a2430; color: #ffb3bf; }
+.tag-compat { background: #24405f; color: #b9d8ff; }
+.tag-incompat { background: #3a3330; color: #d7c7bc; }
+.contradictions:empty { display: none; }
+.contradictions ul { margin: 0; padding-left: 1.2rem; line-height: 1.7; color: #ffc4cb; }
+#status { margin-top: 1rem; }
+@media (max-width: 850px) { .leak-page main { grid-template-columns: 1fr; } }

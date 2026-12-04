@@ -33,6 +33,14 @@
     {
       "workflow_id": "bad-curve",
       "command": "./build/workbench -check bad-curve"
+    },
+    {
+      "workflow_id": "leak-audit",
+      "command": "./build/workbench -check leak-audit"
+    },
+    {
+      "workflow_id": "leak-conflict",
+      "command": "./build/workbench -check leak-conflict"
     }
   ]
 }

@@ -21,6 +21,8 @@ JSON 的 `scan` 是 Base64 编码的 16 位彩色 PNG。`base` 为片基矩形�
 | 逐像素报告逆解证据 | 切换证据图 | 触界、外推和可信像素分类与报告计数一致 | 触界或界外像素不会被计入可信 | `evidence` |
 | 导出曝光预览 | 下载曝光图层 | 输出为目标裁切尺寸的 16 位 PNG | 位深或场景原点改变会影响交付图 | `export` |
 | 拦截错误曝光标尺 | 提交反向或重叠条件的阶梯 | 给出校验错误，保留上一份已生成结果 | 逆解不能使用不满足条件的曲线 | `bad-curve` |
+| 夹缝漏光相容审计 | 提交原扫描坐标夹缝范围、见证透过率区间和安全阶区 | 保留全部相容组合，稳健取样并由留出阶通过后签发 | 单一缝与两条缝均可解释同一组异色见证，其中一种解释使留出阶面积不足 | `leak-audit` |
+| 矛盾见证停止签发 | 加入压住全部可行解释的三色干净见证 | 返回 stopped、相容组合数 0 和冲突见证 | 漏光与干净证据不能同时成立时不得签发可信正片 | `leak-conflict` |
 
 ## 模块与边界
 
@@ -35,7 +37,8 @@ JSON 的 `scan` 是 Base64 编码的 16 位彩色 PNG。`base` 为片基矩形�
 - `internal/film/patch.go` 提供 `patch`。
 - `internal/film/pixel.go` 提供 `asImage`、`evaluate`。
 - `internal/film/validate.go` 提供 `validate`。
+- `internal/leakaudit` 提供夹缝组合枚举、见证硬判、稳健安全取样、留出验证、场景三分类和确定性扫描核对；`internal/product/leak.go` 暴露 `/api/leak-audit` 与 `/leak.html`。
 
 ## 验证
 
-`./build/workbench -check all` 通过同一服务路由执行上述样例和失败分支。项目使用确定性合成数据，不需要账户、数据库或远程服务。独立测试套件留待后续维护。
+`./build/workbench -check all` 通过同一服务路由执行上述样例、失败分支、漏光相容审计和矛盾见证分支。项目使用确定性合成数据，不需要账户、数据库或远程服务。`internal/leakaudit/audit_test.go` 另有 canonical 扫描的 Go 测试。独立测试套件留待后续维护。

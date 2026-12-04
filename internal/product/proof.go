@@ -81,5 +81,7 @@ func checks() map[string]webkit.Check {
 			in.Steps[0].Stops, in.Steps[1].Stops = in.Steps[1].Stops, in.Steps[0].Stops
 			return p.Call("POST", endpoint, in, nil, 422)
 		},
+		"leak-audit":    func(p webkit.Probe) error { return leakAuditCheck(p) },
+		"leak-conflict": func(p webkit.Probe) error { return leakConflictCheck(p) },
 	}
 }

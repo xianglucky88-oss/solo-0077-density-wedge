@@ -6,12 +6,18 @@ import (
 	"local/density-wedge/web"
 )
 
+type ExtraRoute struct {
+	Pattern string
+	Handler http.HandlerFunc
+}
+
 type Routes struct {
 	Path      string
 	BodyLimit int64
 	Sample    func() any
 	Work      http.HandlerFunc
 	Checks    map[string]Check
+	Extra     []ExtraRoute
 }
 
 func makeHandler(routes Routes) http.Handler {
@@ -24,5 +30,8 @@ func makeHandler(routes Routes) http.Handler {
 		r.Body = http.MaxBytesReader(w, r.Body, routes.BodyLimit)
 		routes.Work(w, r)
 	})
+	for _, route := range routes.Extra {
+		mux.HandleFunc(route.Pattern, route.Handler)
+	}
 	return securityHeaders(mux)
 }
