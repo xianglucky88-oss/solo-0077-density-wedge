@@ -40,6 +40,8 @@ export function boot(path, render, options = value => value) {
     }, false);
     toggle.addEventListener('click', recompute);
     document.querySelector('#sample').addEventListener('click', () => process(api.sample, true));
+    const demoLong = document.querySelector('#sample-long');
+    if (demoLong) demoLong.addEventListener('click', () => process(api.sampleLong, true));
     upload.addEventListener('change', () => {
         const file = upload.files[0];
         upload.value = '';

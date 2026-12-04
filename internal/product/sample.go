@@ -9,12 +9,16 @@ import (
 	"math"
 )
 
-func scanned(stops float64) color.NRGBA64 {
+// scannedEq 按短曝等效档合成三色扫描码值。
+func scannedEq(eq [3]float64) color.NRGBA64 {
 	var v [3]uint16
 	for c, base := range [3]float64{.82, .52, .33} {
-		v[c] = uint16(math.Round(160 + 65000*base*math.Pow(10, -(.16+float64(c)*.025)*(stops+3.5))))
+		v[c] = uint16(math.Round(160 + 65000*base*math.Pow(10, -(.16+float64(c)*.025)*(eq[c]+3.5))))
 	}
 	return color.NRGBA64{R: v[0], G: v[1], B: v[2], A: 65535}
+}
+func scanned(stops float64) color.NRGBA64 {
+	return scannedEq([3]float64{stops, stops, stops})
 }
 func fill(img *image.NRGBA64, r film.Rect, c color.NRGBA64) {
 	for y := r.Y; y < r.Y+r.Height; y++ {

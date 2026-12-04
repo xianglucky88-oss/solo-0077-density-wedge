@@ -14,5 +14,8 @@ func Process(ctx context.Context, in Input) (Report, error) {
 	if err != nil {
 		return Report{}, err
 	}
+	if in.Long != nil {
+		return restore(ctx, img, in, c)
+	}
 	return invert(ctx, img, in, c)
 }

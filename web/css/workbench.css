@@ -15,4 +15,7 @@ figcaption { margin:.7rem 0; }
 button,select { padding:.42rem .65rem; border:1px solid var(--line); border-radius:.3rem; background:#382b25; color:inherit; }
 .import,details { display:block; margin:.6rem 0; }
 #coverage,#status { margin-top:.7rem; }
+#long { grid-column:1/-1; padding:1rem; border:1px solid var(--line); background:#171413; }
+#long h3 { margin:1rem 0 .4rem; font-size:1rem; color:#ffd1a5; }
+#long h3:first-child { margin-top:0; }
 @media(max-width:850px) { main { grid-template-columns:1fr; } header { align-items:start; flex-direction:column; } }

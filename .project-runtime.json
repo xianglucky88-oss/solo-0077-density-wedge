@@ -33,6 +33,26 @@
     {
       "workflow_id": "bad-curve",
       "command": "./build/workbench -check bad-curve"
+    },
+    {
+      "workflow_id": "long-strip-reject",
+      "command": "./build/workbench -check long-strip-reject"
+    },
+    {
+      "workflow_id": "long-no-fallback",
+      "command": "./build/workbench -check long-no-fallback"
+    },
+    {
+      "workflow_id": "long-strip-vote",
+      "command": "./build/workbench -check long-strip-vote"
+    },
+    {
+      "workflow_id": "long-restore",
+      "command": "./build/workbench -check long-restore"
+    },
+    {
+      "workflow_id": "long-accept-offscale",
+      "command": "./build/workbench -check long-accept-offscale"
     }
   ]
 }

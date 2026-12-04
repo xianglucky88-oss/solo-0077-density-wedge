@@ -26,4 +26,5 @@ type Report struct {
 	Scan          []byte      `json:"scan"`
 	Counts        [4]int      `json:"counts"`
 	ChannelCounts [3][4]int   `json:"channel_counts"`
+	Long          *LongReport `json:"long,omitempty"`
 }

@@ -16,7 +16,7 @@ func call(p webkit.Probe, in film.Input) (film.Report, error) {
 	return r, e
 }
 func checks() map[string]webkit.Check {
-	return map[string]webkit.Check{
+	all := map[string]webkit.Check{
 		"curve": func(p webkit.Probe) error {
 			var in film.Input
 			if e := p.Call("GET", endpoint+"/sample", nil, &in, 200); e != nil {
@@ -82,4 +82,8 @@ func checks() map[string]webkit.Check {
 			return p.Call("POST", endpoint, in, nil, 422)
 		},
 	}
+	for name, check := range longChecks() {
+		all[name] = check
+	}
+	return all
 }

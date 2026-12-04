@@ -41,5 +41,64 @@ func validate(in Input, b image.Rectangle) error {
 		}
 		occupied = append(occupied, candidate)
 	}
+	if in.Long != nil {
+		if err := validateLong(in.Long, b, occupied, labels); err != nil {
+			return err
+		}
+	}
+	return nil
+}
+
+func validateLong(o *LongOrder, b image.Rectangle, occupied []image.Rectangle, labels map[string]bool) error {
+	if o.ShortDuration <= 0 || o.ShortDuration > 1e6 {
+		return fmt.Errorf("短曝节点时长应在 0 至 1e6 秒之间")
+	}
+	if o.SceneDuration <= 0 || o.SceneDuration > 1e9 {
+		return fmt.Errorf("场景时长应在 0 至 1e9 秒之间")
+	}
+	if o.MaxReject < 0 || o.MaxReject > 4 {
+		return fmt.Errorf("剔除上限应在 0 至 4 之间")
+	}
+	if len(o.Strips) < 1 || len(o.Strips) > 24 {
+		return fmt.Errorf("需提供 1 至 24 块长曝试片")
+	}
+	perDuration := map[float64]int{}
+	for _, strip := range o.Strips {
+		label := strings.TrimSpace(strip.Label)
+		if label == "" || len(label) > 96 || labels[label] {
+			return fmt.Errorf("试片标签重复、无效")
+		}
+		labels[label] = true
+		if strip.Duration <= o.ShortDuration || strip.Duration > 1e9 {
+			return fmt.Errorf("试片 %s 的照射时长须大于短曝节点", label)
+		}
+		if strip.Stops < -24 || strip.Stops > 24 {
+			return fmt.Errorf("试片 %s 标称曝光量超限", label)
+		}
+		if strip.MeterMin > strip.MeterMax || strip.MeterMin < -12 || strip.MeterMax > 12 {
+			return fmt.Errorf("试片 %s 的共同测光误差范围无效", label)
+		}
+		for _, tol := range strip.Tolerance {
+			if tol < 0 || tol > 2 {
+				return fmt.Errorf("试片 %s 的读数允差应在 0 至 2 停之间", label)
+			}
+		}
+		if !strip.Area.bounded(b) || strip.Area.Width*strip.Area.Height < 9 {
+			return fmt.Errorf("试片 %s 超出图像或小于九个像素", label)
+		}
+		candidate := strip.Area.rect()
+		for _, prior := range occupied {
+			if candidate.Overlaps(prior) {
+				return fmt.Errorf("试片 %s 与其他区域重叠", label)
+			}
+		}
+		occupied = append(occupied, candidate)
+		if !strip.Accept {
+			perDuration[strip.Duration]++
+			if perDuration[strip.Duration] > 12 {
+				return fmt.Errorf("同一时长的拟合试片不超过 12 块")
+			}
+		}
+	}
 	return nil
 }

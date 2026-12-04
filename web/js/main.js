@@ -1,7 +1,7 @@
 import { boot } from './editor.js';
 import { showPlane } from './planes.js';
 import { calibrationGraph } from './wedge-chart.js';
-import { showReport } from './readout.js';
+import { showReport, showLong } from './readout.js';
 import { bytes,save } from './file.js';
 const layer = document.querySelector('#layer');
 const image = document.querySelector('#image');
@@ -13,6 +13,7 @@ boot('/api/density-wedge', out => {
     applyLayer();
     calibrationGraph(document.querySelector('#curve'),out.calibration.curves);
     showReport(out);
+    showLong(out);
 });
 layer.addEventListener('change',applyLayer);
 document.querySelector('#save').addEventListener('click', () => {
@@ -20,6 +21,6 @@ document.querySelector('#save').addEventListener('click', () => {
 });
 document.querySelector('#report').addEventListener('click', () => {
     if (!output) return;
-    const { calibration,counts,channel_counts,crop,display_min,display_max }=output;
-    save('曝光标定报告.json',JSON.stringify({calibration,counts,channel_counts,crop,display_min,display_max},null,2));
+    const { calibration,counts,channel_counts,crop,display_min,display_max,long }=output;
+    save('曝光标定报告.json',JSON.stringify({calibration,counts,channel_counts,crop,display_min,display_max,long},null,2));
 });

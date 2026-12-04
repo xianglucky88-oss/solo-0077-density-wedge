@@ -47,6 +47,28 @@
       ]
     },
     {
+      "id": "internal/film/long.go",
+      "path": "internal/film/long.go",
+      "symbols": [
+        "restore"
+      ]
+    },
+    {
+      "id": "internal/film/longfit.go",
+      "path": "internal/film/longfit.go",
+      "symbols": [
+        "fitNode"
+      ]
+    },
+    {
+      "id": "internal/film/longscene.go",
+      "path": "internal/film/longscene.go",
+      "symbols": [
+        "interpolate",
+        "renderLong"
+      ]
+    },
+    {
       "id": "internal/film/patch.go",
       "path": "internal/film/patch.go",
       "symbols": [
@@ -161,6 +183,91 @@
         "internal/film/calibration.go",
         "internal/film/fit.go"
       ]
+    },
+    {
+      "id": "long-strip-reject",
+      "name": "长曝试片拟合",
+      "entry": "提交长曝工单",
+      "success": "短曝尺换等效档，同时长内以整块试片求解释，留片最多者并列保留",
+      "failure": "越短尺或不能共用测光误差的试片不计入支持，超过剔除上限不核验",
+      "verification": "./build/workbench -check long-strip-reject",
+      "steps": [
+        "internal/film/long.go (restore)",
+        "internal/film/longfit.go (fitNode)",
+        "internal/film/fit.go (lookup)"
+      ],
+      "module_ids": [
+        "internal/film/long.go",
+        "internal/film/longfit.go",
+        "internal/film/fit.go"
+      ]
+    },
+    {
+      "id": "long-no-fallback",
+      "name": "独立验收阶筛选",
+      "entry": "查看解释核验结果",
+      "success": "验收阶只筛选留片最多的解释",
+      "failure": "失败时退回票数更低的解释",
+      "verification": "./build/workbench -check long-no-fallback",
+      "steps": [
+        "internal/film/long.go (restore)",
+        "internal/film/longfit.go (fitNode)"
+      ],
+      "module_ids": [
+        "internal/film/long.go",
+        "internal/film/longfit.go"
+      ]
+    },
+    {
+      "id": "long-strip-vote",
+      "name": "整片约束对照",
+      "entry": "两组同票解释对照",
+      "success": "逐色挑块拼不出的校准不成立，验收只认其中一组",
+      "failure": "按色各自挑块会拼出同一实物不成立的校准",
+      "verification": "./build/workbench -check long-strip-vote",
+      "steps": [
+        "internal/film/long.go (restore)",
+        "internal/film/longfit.go (fitNode)"
+      ],
+      "module_ids": [
+        "internal/film/long.go",
+        "internal/film/longfit.go"
+      ]
+    },
+    {
+      "id": "long-restore",
+      "name": "场景曝光还原",
+      "entry": "查看还原正片与证据图",
+      "success": "相邻已核验节点按对数时长插值，单段取中点，多段或无证据标待查",
+      "failure": "改变显示范围不能改变证据",
+      "verification": "./build/workbench -check long-restore",
+      "steps": [
+        "internal/film/long.go (restore)",
+        "internal/film/longscene.go (interpolate)",
+        "internal/film/longscene.go (renderLong)"
+      ],
+      "module_ids": [
+        "internal/film/long.go",
+        "internal/film/longscene.go"
+      ]
+    },
+    {
+      "id": "long-accept-offscale",
+      "name": "验收阶越尺拦截",
+      "entry": "验收阶蓝色落到短尺外",
+      "success": "节点核验失败，相邻有效时长不能跨过该节点",
+      "failure": "跨过失败节点插值或向尺外时长外推",
+      "verification": "./build/workbench -check long-accept-offscale",
+      "steps": [
+        "internal/film/long.go (restore)",
+        "internal/film/longfit.go (fitNode)",
+        "internal/film/longscene.go (interpolate)"
+      ],
+      "module_ids": [
+        "internal/film/long.go",
+        "internal/film/longfit.go",
+        "internal/film/longscene.go"
+      ]
     }
   ],
   "complexity": {
@@ -168,7 +275,10 @@
       "optical_density",
       "monotone_inversion",
       "holdout_verification",
-      "per_pixel_evidence"
+      "per_pixel_evidence",
+      "whole_strip_reciprocity_fit",
+      "acceptance_filtering",
+      "log_time_interpolation"
     ]
   }
 }
