@@ -33,6 +33,22 @@
     {
       "workflow_id": "bad-curve",
       "command": "./build/workbench -check bad-curve"
+    },
+    {
+      "workflow_id": "wedge-locate",
+      "command": "./build/workbench -check wedge-locate"
+    },
+    {
+      "workflow_id": "wedge-ambiguity",
+      "command": "./build/workbench -check wedge-ambiguity"
+    },
+    {
+      "workflow_id": "wedge-bad-references",
+      "command": "./build/workbench -check wedge-bad-references"
+    },
+    {
+      "workflow_id": "wedge-unknown-confirm",
+      "command": "./build/workbench -check wedge-unknown-confirm"
     }
   ]
 }

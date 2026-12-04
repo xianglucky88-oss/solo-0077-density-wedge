@@ -67,6 +67,48 @@
       "symbols": [
         "validate"
       ]
+    },
+    {
+      "id": "internal/film/wedge.go",
+      "path": "internal/film/wedge.go",
+      "symbols": [
+        "WedgeWorkOrder",
+        "WedgeCandidate",
+        "LocateResult",
+        "validateOrder"
+      ]
+    },
+    {
+      "id": "internal/film/wedge_locate.go",
+      "path": "internal/film/wedge_locate.go",
+      "symbols": [
+        "Analyze",
+        "Locate",
+        "Confirm",
+        "collapseAttributions"
+      ]
+    },
+    {
+      "id": "internal/film/wedge_bands.go",
+      "path": "internal/film/wedge_bands.go",
+      "symbols": [
+        "detectStripBands"
+      ]
+    },
+    {
+      "id": "internal/film/wedge_candidate.go",
+      "path": "internal/film/wedge_candidate.go",
+      "symbols": [
+        "buildCandidate",
+        "evaluateChecks"
+      ]
+    },
+    {
+      "id": "internal/product/wedge_check.go",
+      "path": "internal/product/wedge_check.go",
+      "symbols": [
+        "wedgeChecks"
+      ]
     }
   ],
   "workflows": [
@@ -161,6 +203,45 @@
         "internal/film/calibration.go",
         "internal/film/fit.go"
       ]
+    },
+    {
+      "id": "wedge-locate",
+      "name": "调头阶梯槽位定位与独立核对",
+      "entry": "提交圈窄条、阶距范围、可缺失阶数与多处独立参考阶的工单",
+      "success": "原扫描坐标找回双向连续槽位，缺格保留编号，三通道可分辨正向密度，拟合尺通过全部独立核对并发布逆解",
+      "failure": "干扰条能拟合但核对不对时不得胜出；参考阶不符合共同阶距与容差时报错",
+      "verification": "./build/workbench -check wedge-locate",
+      "steps": [
+        "internal/film/wedge_bands.go (detectStripBands)",
+        "internal/film/wedge_locate.go (Analyze/Locate)",
+        "internal/film/wedge_candidate.go (buildCandidate/evaluateChecks)",
+        "internal/film/fit.go (fit/lookup)"
+      ],
+      "module_ids": [
+        "internal/film/wedge.go",
+        "internal/film/wedge_locate.go",
+        "internal/film/wedge_bands.go",
+        "internal/film/wedge_candidate.go",
+        "internal/product/wedge_sample.go",
+        "internal/product/wedge_check.go"
+      ]
+    },
+    {
+      "id": "wedge-ambiguity",
+      "name": "同分槽位归属人工确认闸门",
+      "entry": "两个同构条带产生同分但归属不同的候选",
+      "success": "返回 ambiguous 与各候选原位坐标，确认前不发布逆解；确认后按候选 ID 发布对应归属",
+      "failure": "未确认即发布新逆解，或确认后槽位归属不随候选选择改变",
+      "verification": "./build/workbench -check wedge-ambiguity",
+      "steps": [
+        "internal/film/wedge_locate.go (Analyze/Confirm)",
+        "internal/product/wedge_check.go (checkWedgeAmbiguity)"
+      ],
+      "module_ids": [
+        "internal/film/wedge_locate.go",
+        "internal/product/wedge_check.go",
+        "web/js/wedge-locate.js"
+      ]
     }
   ],
   "complexity": {
@@ -168,7 +249,12 @@
       "optical_density",
       "monotone_inversion",
       "holdout_verification",
-      "per_pixel_evidence"
+      "per_pixel_evidence",
+      "wedge_slot_lattice_search",
+      "bidirectional_reading",
+      "reference_geometry_anchoring",
+      "candidate_arbitration",
+      "ambiguity_confirmation_gate"
     ]
   }
 }

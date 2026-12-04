@@ -3,17 +3,20 @@ import { showPlane } from './planes.js';
 import { calibrationGraph } from './wedge-chart.js';
 import { showReport } from './readout.js';
 import { bytes,save } from './file.js';
+import { initWedge } from './wedge-locate.js';
 const layer = document.querySelector('#layer');
 const image = document.querySelector('#image');
 const caption = document.querySelector('#caption');
 let output;
 function applyLayer() { if (output) showPlane(image,caption,output,layer.value); }
-boot('/api/density-wedge', out => {
-    output=out;
+function renderOutput(out) {
+    output = out;
     applyLayer();
     calibrationGraph(document.querySelector('#curve'),out.calibration.curves);
     showReport(out);
-});
+}
+boot('/api/density-wedge', renderOutput);
+initWedge('/api/density-wedge', renderOutput);
 layer.addEventListener('change',applyLayer);
 document.querySelector('#save').addEventListener('click', () => {
     if (output) save(`${image.alt}.png`,bytes(output[layer.value]),'image/png');

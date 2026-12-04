@@ -4,11 +4,13 @@ import (
 	"fmt"
 	"image"
 	"image/color"
+	"math"
 )
 
 type Patch struct {
 	Median   RGB    `json:"median"`
 	MAD      RGB    `json:"mad"`
+	MeanDev  RGB    `json:"mean_dev"`
 	Accepted [3]int `json:"accepted"`
 	Pixels   int    `json:"pixels"`
 }
@@ -33,6 +35,11 @@ func patch(src *image.NRGBA64, area Rect, lo, hi uint16) (Patch, error) {
 		}
 		result.Median[c] = median(samples)
 		result.MAD[c] = mad(samples, result.Median[c])
+		var dev float64
+		for _, v := range samples {
+			dev += math.Abs(v - result.Median[c])
+		}
+		result.MeanDev[c] = dev / float64(len(samples))
 	}
 	return result, nil
 }
