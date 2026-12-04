@@ -31,6 +31,10 @@
       "command": "./build/workbench -check export"
     },
     {
+      "workflow_id": "grading",
+      "command": "./build/workbench -check grading"
+    },
+    {
       "workflow_id": "bad-curve",
       "command": "./build/workbench -check bad-curve"
     }

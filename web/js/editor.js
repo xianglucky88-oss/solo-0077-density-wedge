@@ -51,5 +51,10 @@ export function boot(path, render, options = value => value) {
         }, true);
     });
     process(api.sample, true);
-    return { recompute, current: () => input, output: () => derived };
+    return {
+        recompute,
+        current: () => input,
+        output: () => derived,
+        load: value => process(async () => value, true),
+    };
 }

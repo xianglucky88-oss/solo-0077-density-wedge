@@ -14,3 +14,14 @@ export function bytes(base64) {
 export function imageURL(base64) {
     return `data:image/png;base64,${base64}`;
 }
+
+export function downloadBlob(name, blob) {
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = name;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 4000);
+}

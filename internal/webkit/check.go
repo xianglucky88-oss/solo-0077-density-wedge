@@ -54,3 +54,16 @@ func (p Probe) Call(method, path string, value, target any, status int) error {
 	}
 	return nil
 }
+
+// CallBytes 发起生产 HTTP 入口请求并返回原始状态码与响应体，
+// 供检查验证非 JSON 产物（如自包含 HTML 调色件）。
+func (p Probe) CallBytes(method, path string, value any) (int, []byte, error) {
+	body, err := json.Marshal(value)
+	if err != nil {
+		return 0, nil, err
+	}
+	request := httptest.NewRequest(method, path, bytes.NewReader(body))
+	result := httptest.NewRecorder()
+	p.handler.ServeHTTP(result, request)
+	return result.Code, result.Body.Bytes(), nil
+}

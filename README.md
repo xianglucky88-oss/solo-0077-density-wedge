@@ -15,11 +15,23 @@ mkdir -p build && CGO_ENABLED=0 go build -o build/workbench ./cmd/workbench
 
 载入样例查看各通道密度曲线及留验阶的曝光残差。切换曝光图与证据图，下载选中图层或独立标定报告。
 
+## 调色件交付（可下载、可由工作台独立重开）
+
+把负片反求的正片交给调色同事时，只带 PNG 无法区分“显示压白”与“扫描读数失去可信度”。工作台因此提供自包含的**调色件**：
+
+- 顶栏「下载调色件」对当前已计算项目调用 `POST /api/density-wedge/grading?format=html`，下载单文件 `胶片调色件.html`：数据包（Base64）、查看器脚本与样式全部内联，双击即可在浏览器独立打开，无需原扫描文件、工单或阶梯图。
+- 「打开调色件」（或直接访问 `/grading.html`）可在工作台内重开调色件：接受 `POST /api/density-wedge/grading` 返回的 JSON 包（`schema: density-wedge/grading-package`），也接受下载的单文件 HTML。
+- 交件影像范围**只限首次反求的裁区**：包内是裁区逐像素、逐通道的原扫描 uint16 整数码（小端 Base64）、首次反求的五类证据码、原校准曲线、黑白位与原显示窗，以及首次成片的原始 16 位 PNG。
+- 查看器支持：按**原扫描坐标**数值或拖拽选择子区（超出首次裁区的部分画缺数据底纹并计数）；用**原来的校准**调节显示曝光补偿（负值调暗，只重映射正片；回到 0 停即按包内首次成片 PNG 逐像素复原）；点击或输入坐标查询每个位置红/绿/蓝的原扫描整数码与证据。
+- 证据分五类分别标明：`标尺内·可信`、`尺下`、`尺上`、`扫描触底（原码 ≤ black）`、`扫描触顶（原码 ≥ white）`。显示用的 0/65535 边界档与曲线端点档不作为确定扫描读数；标尺内且扫描未触顶触底的查询码与首次读入完全一致（检查容忍至多一码）。
+
+侧栏「验收场景（非零裁区·四类证据）」载入确定性验收项目：裁区原点 `(72,56)` 不为零；`(84,64)` 一带红通道码 0 为扫描触底，同块蓝通道是 1.7→3.0 停的标尺内渐变，却被原显示窗 `[-2,1.5]` 整体压白；紧邻的 `(92,64)` 绿通道码 65535 为扫描触顶；另有 `(84,74)` 尺上与 `(92,74)` 尺下对照块。调暗到 EV=-2 时蓝渐变恢复为 124…219 的八级层次，查询码不变，红绿截断状态保持。
+
 ## 项目输入
 
 JSON 的 `scan` 是 Base64 编码的 16 位彩色 PNG。`base` 为片基矩形，`steps` 含标签、记录曝光停数、采样矩形及是否留验，`crop` 为场景区域。`black`、`white` 是扫描黑白码值，`display_min`、`display_max` 为预览曝光范围。坐标原点在左上。
 
-通过 `GET /api/density-wedge/sample` 获取内置项目 JSON。将同结构的 JSON 提交到 `POST /api/density-wedge` 可得到工作流结果或可读错误。服务默认仅监听本机。浏览器前端使用 HTML、CSS 和原生 JavaScript 模块。
+通过 `GET /api/density-wedge/sample` 获取内置项目 JSON，通过 `GET /api/density-wedge/acceptance` 获取上述调色件验收项目。将同结构的 JSON 提交到 `POST /api/density-wedge` 可得到工作流结果或可读错误；提交到 `POST /api/density-wedge/grading` 得到调色件 JSON（加 `?format=html` 得到单文件 HTML）。服务默认仅监听本机。浏览器前端使用 HTML、CSS 和原生 JavaScript（调色件查看器为无依赖 UMD 脚本，核心逻辑可在 Node 中直接验收）。
 
 ## 运行检查
 
@@ -27,4 +39,6 @@ JSON 的 `scan` 是 Base64 编码的 16 位彩色 PNG。`base` 为片基矩形�
 ./build/workbench -check all
 ```
 
-`-check` 也接受单个工作流名。检查通过生产 HTTP 入口，使用内置确定性数据。详细规则和工作流见 `PROJECT_SPEC.md`。独立测试套件留待后续维护。
+`-check` 也接受单个工作流名：`curve`、`holdout`、`evidence`、`export`、`bad-curve`、`grading`。检查通过生产 HTTP 入口，使用内置确定性数据；`grading` 覆盖调色件格式、非零原点裁区、四类证据标记、码值一致性（至多一码）、原显示压白、计数一致与单文件 HTML 产物。详细规则和工作流见 `PROJECT_SPEC.md`。
+
+`verify/` 下另有独立验收脚本：`core-check.cjs` 用 Node 直接校验调色件核心逻辑（17 组），`browser-acceptance.cjs` 用 Playwright + 本机 Chromium 走查单文件 HTML 独立重开、工作台下载/重开与 `/grading.html`（45+ 项断言，含调暗恢复蓝层次与状态保持）。这些脚本不参与 Go 构建。

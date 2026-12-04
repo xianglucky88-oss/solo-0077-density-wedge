@@ -1,0 +1,78 @@
+/* 调色件独立查看器样式：自包含变量，离线单文件 HTML 内联后同样可用。 */
+/* 作者样式中的 display 规则会盖过 UA 的 [hidden]，这里强制隐藏带 hidden 的视图。 */
+[hidden] { display: none !important; }
+:root {
+  --g-bg: #201b19;
+  --g-panel: #171413;
+  --g-panel-2: #28211d;
+  --g-line: #604c42;
+  --g-text: #f7e3d2;
+  --g-muted: #c9b3a3;
+  --g-accent: #edab72;
+  --g-green: #2f9e76;
+  --g-blue: #5b8cff;
+  --g-orange: #f7a93f;
+  --g-red: #e84461;
+  --g-magenta: #d63384;
+  --g-error: #ff988b;
+  color-scheme: dark;
+}
+.grading-app { color: var(--g-text); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; padding: 1.1rem clamp(0.9rem, 3vw, 2.4rem) 2.5rem; }
+.grading-app button, .grading-app input, .grading-app select { font: inherit; }
+.grading-app button { cursor: pointer; padding: .42rem .7rem; border: 1px solid var(--g-line); border-radius: .3rem; background: #382b25; color: var(--g-text); }
+.grading-app button:hover { border-color: var(--g-accent); }
+.grading-app button.primary { background: #6b4a33; border-color: var(--g-accent); color: #ffe7d0; }
+.grading-app button:disabled { cursor: wait; opacity: .6; }
+.grading-app input[type=number], .grading-app input[type=text], .grading-app select {
+  padding: .38rem .5rem; border: 1px solid var(--g-line); border-radius: .3rem; background: var(--g-panel-2); color: var(--g-text); min-width: 0;
+}
+.grading-app input[type=range] { width: 100%; accent-color: var(--g-accent); }
+.grading-app h2 { font-family: ui-serif, Georgia, serif; color: #ffd1a5; font-size: 1.12rem; margin: 0 0 .6rem; }
+.grading-head { display: flex; flex-wrap: wrap; gap: .8rem 1.2rem; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--g-line); padding-bottom: .8rem; margin-bottom: 1.1rem; }
+.grading-head h1 { font-family: ui-serif, Georgia, serif; color: #ffd1a5; font-size: 1.45rem; margin: 0; }
+.grading-badge { display: inline-block; font-size: .78rem; border: 1px solid var(--g-line); border-radius: 999px; padding: .16rem .6rem; color: var(--g-muted); margin-right: .4rem; }
+.grading-badge.ok { border-color: var(--g-green); color: #8fe0c2; }
+.grading-actions { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.grading-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(19rem, 27rem); gap: 1.2rem; align-items: start; }
+.grading-col { display: flex; flex-direction: column; gap: 1.1rem; min-width: 0; }
+.g-card { border: 1px solid var(--g-line); background: var(--g-panel); border-radius: .5rem; padding: .9rem 1rem; }
+.g-stage-wrap { position: relative; background: #0c0a09; border: 1px solid var(--g-line); border-radius: .4rem; overflow: hidden; }
+#g-main-canvas { display: block; width: 100%; height: auto; image-rendering: pixelated; cursor: crosshair; }
+.g-stage-hint { font-size: .82rem; color: var(--g-muted); margin: .55rem 0 0; }
+.g-coords { font-variant-numeric: tabular-nums; font-size: .86rem; color: var(--g-accent); min-height: 1.2em; }
+.g-controls { display: grid; gap: .55rem; }
+.g-row { display: flex; flex-wrap: wrap; gap: .55rem; align-items: center; }
+.g-row label { font-size: .88rem; color: var(--g-muted); }
+.g-ev-readout { font-variant-numeric: tabular-nums; color: var(--g-accent); min-width: 5.5em; }
+.g-legend { display: flex; flex-wrap: wrap; gap: .4rem .7rem; margin-top: .6rem; }
+.g-chip { display: inline-flex; align-items: center; gap: .35rem; font-size: .8rem; color: var(--g-text); }
+.g-dot { width: .72em; height: .72em; border-radius: 50%; display: inline-block; border: 1px solid rgba(255,255,255,.35); }
+.g-query-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: .45rem; align-items: end; }
+.g-query-grid .g-field { display: flex; flex-direction: column; gap: .25rem; font-size: .8rem; color: var(--g-muted); }
+.g-channel { border: 1px solid var(--g-line); border-radius: .4rem; padding: .6rem .7rem; margin-top: .6rem; background: var(--g-panel-2); }
+.g-channel-head { display: flex; justify-content: space-between; gap: .5rem; align-items: center; flex-wrap: wrap; }
+.g-channel-name { font-weight: 700; }
+.g-code { font-size: 1.05rem; font-variant-numeric: tabular-nums; font-weight: 700; }
+.g-status { display: inline-flex; align-items: center; gap: .35rem; font-size: .82rem; font-weight: 600; border-radius: 999px; padding: .14rem .6rem; border: 1px solid currentColor; }
+.g-evidence-detail { margin: .4rem 0 0; font-size: .82rem; color: var(--g-muted); line-height: 1.45; }
+.g-missing { color: var(--g-error); font-weight: 600; }
+.g-sub-canvas-wrap { margin-top: .6rem; background: #0c0a09; border: 1px solid var(--g-line); border-radius: .4rem; overflow: auto; max-height: 22rem; }
+#g-sub-canvas { display: block; image-rendering: pixelated; }
+.g-sub-meta { font-size: .82rem; color: var(--g-muted); margin-top: .45rem; line-height: 1.5; }
+.g-table { width: 100%; border-collapse: collapse; font-size: .82rem; margin-top: .5rem; }
+.g-table th, .g-table td { text-align: right; padding: .32rem .4rem; border-bottom: 1px solid var(--g-line); font-variant-numeric: tabular-nums; }
+.g-table th:first-child, .g-table td:first-child { text-align: left; }
+.g-table th { color: var(--g-muted); font-weight: 600; }
+#g-curve { width: 100%; max-height: 10rem; background: var(--g-panel-2); border-radius: .3rem; }
+#g-curve * { fill: none; stroke-width: 2; }
+.g-axis { stroke: #7d6558; }
+.g-ch-0 { stroke: #fb765c; }
+.g-ch-1 { stroke: #9bc08b; }
+.g-ch-2 { stroke: #6da8f4; }
+.g-note { font-size: .8rem; color: var(--g-muted); line-height: 1.55; border-left: 3px solid var(--g-accent); padding-left: .7rem; margin: .7rem 0 0; }
+.g-error { color: var(--g-error); font-size: .88rem; min-height: 1.2em; }
+.g-empty { border: 1px dashed var(--g-line); border-radius: .5rem; padding: 2.2rem 1.2rem; text-align: center; color: var(--g-muted); }
+.g-empty .big { font-size: 1.05rem; color: var(--g-text); margin-bottom: .5rem; }
+.g-hidden-file { display: none; }
+.grade-view[hidden] { display: none; }
+@media (max-width: 900px) { .grading-grid { grid-template-columns: 1fr; } .g-query-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }

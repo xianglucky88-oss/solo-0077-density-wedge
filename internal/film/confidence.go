@@ -27,3 +27,21 @@ func combined(values [3]Estimate) Estimate {
 	}
 	return Supported
 }
+
+// statusCode 把逐通道 Estimate 与原始码值方向合并为调色件使用的五类证据码。
+// 扫描触顶/触底必须按首次读入的整数码与黑/白位判定，显示边界档不参与。
+func statusCode(raw uint16, state Estimate, black, white uint16) byte {
+	switch state {
+	case Clipped:
+		if raw <= black {
+			return StatusScanBottom
+		}
+		return StatusScanTop
+	case Below:
+		return StatusBelow
+	case Above:
+		return StatusAbove
+	default:
+		return StatusSupported
+	}
+}

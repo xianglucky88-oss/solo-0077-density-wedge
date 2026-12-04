@@ -17,6 +17,8 @@ type Calibration struct {
 type Report struct {
 	Width         int         `json:"width"`
 	Height        int         `json:"height"`
+	ScanWidth     int         `json:"scan_width"`
+	ScanHeight    int         `json:"scan_height"`
 	Crop          Rect        `json:"crop"`
 	DisplayMin    float64     `json:"display_min"`
 	DisplayMax    float64     `json:"display_max"`
@@ -26,4 +28,8 @@ type Report struct {
 	Scan          []byte      `json:"scan"`
 	Counts        [4]int      `json:"counts"`
 	ChannelCounts [3][4]int   `json:"channel_counts"`
+	// Codes 是首次反求裁区内逐像素、逐通道的原扫描整数码（行优先 RGB 交错）。
+	Codes []uint16 `json:"-"`
+	// Status 是与 Codes 同序的逐通道证据码，取值见 grading.go 的 Status* 常量。
+	Status []byte `json:"-"`
 }

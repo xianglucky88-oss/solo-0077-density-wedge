@@ -67,6 +67,31 @@
       "symbols": [
         "validate"
       ]
+    },
+    {
+      "id": "internal/film/grading.go",
+      "path": "internal/film/grading.go",
+      "symbols": [
+        "GradingPackage",
+        "BuildGradingPackage",
+        "DecodeCodes",
+        "DecodeStatus"
+      ]
+    },
+    {
+      "id": "internal/product/acceptance.go",
+      "path": "internal/product/acceptance.go",
+      "symbols": [
+        "acceptance",
+        "acceptCode"
+      ]
+    },
+    {
+      "id": "internal/product/artifact.go",
+      "path": "internal/product/artifact.go",
+      "symbols": [
+        "standaloneGradingHTML"
+      ]
     }
   ],
   "workflows": [
@@ -145,6 +170,28 @@
       ]
     },
     {
+      "id": "grading",
+      "name": "交付可独立重开的调色件",
+      "entry": "下载调色件并由工作台或单文件 HTML 重开",
+      "success": "包内含非零原点裁区的原扫描码、五类证据、原校准与首次成片 PNG；调暗恢复显示压白的蓝色层次且查询码不变，红绿扫描截断状态保持，超裁区标缺数据",
+      "failure": "把显示边界档误当扫描读数、调色件夹带裁区外扫描或改曝光改写证据",
+      "verification": "./build/workbench -check grading",
+      "steps": [
+        "internal/product/acceptance.go (acceptance)",
+        "internal/film/invert.go (invert)",
+        "internal/film/grading.go (BuildGradingPackage)",
+        "internal/product/artifact.go (standaloneGradingHTML)",
+        "web/js/grading.js (mount)"
+      ],
+      "module_ids": [
+        "internal/film/grading.go",
+        "internal/product/acceptance.go",
+        "internal/product/artifact.go",
+        "web/js/grading.js",
+        "web/grading.html"
+      ]
+    },
+    {
       "id": "bad-curve",
       "name": "拦截错误曝光标尺",
       "entry": "提交反向或重叠条件的阶梯",
@@ -168,7 +215,8 @@
       "optical_density",
       "monotone_inversion",
       "holdout_verification",
-      "per_pixel_evidence"
+      "per_pixel_evidence",
+      "self_contained_grading_package"
     ]
   }
 }

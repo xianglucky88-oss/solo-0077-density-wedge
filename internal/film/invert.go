@@ -8,16 +8,25 @@ import (
 func invert(ctx context.Context, src *image.NRGBA64, input Input, calibration Calibration) (Report, error) {
 	area := image.Rect(0, 0, input.Crop.Width, input.Crop.Height)
 	out, proof, scan := image.NewNRGBA64(area), image.NewNRGBA(area), image.NewNRGBA64(area)
-	report := Report{Calibration: calibration, Width: area.Dx(), Height: area.Dy(), Crop: input.Crop, DisplayMin: input.DisplayMin, DisplayMax: input.DisplayMax}
+	report := Report{
+		Calibration: calibration, Width: area.Dx(), Height: area.Dy(),
+		ScanWidth: src.Bounds().Dx(), ScanHeight: src.Bounds().Dy(),
+		Crop: input.Crop, DisplayMin: input.DisplayMin, DisplayMax: input.DisplayMax,
+		Codes:  make([]uint16, 0, area.Dx()*area.Dy()*3),
+		Status: make([]byte, 0, area.Dx()*area.Dy()*3),
+	}
 	for y := 0; y < area.Dy(); y++ {
 		if err := ctx.Err(); err != nil {
 			return Report{}, err
 		}
 		for x := 0; x < area.Dx(); x++ {
 			c := src.NRGBA64At(input.Crop.X+x, input.Crop.Y+y)
-			exposure, state := evaluate(channels(c), calibration, input)
-			for ch, code := range state {
-				report.ChannelCounts[ch][code]++
+			raw := channels(c)
+			exposure, state := evaluate(raw, calibration, input)
+			for ch, code := range raw {
+				report.Codes = append(report.Codes, code)
+				report.Status = append(report.Status, statusCode(code, state[ch], input.Black, input.White))
+				report.ChannelCounts[ch][state[ch]]++
 			}
 			group := combined(state)
 			report.Counts[group]++
