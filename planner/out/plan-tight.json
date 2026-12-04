@@ -1,0 +1,5072 @@
+{
+  "work_order_name": "workorder-tight",
+  "feasible": false,
+  "min_backup_count": 0,
+  "chosen_backup_ids": null,
+  "chosen_backup_in_workorder_order": null,
+  "roster_ids": null,
+  "tied_min_backup_sets": null,
+  "confirmed_ids": [
+    "WO-01",
+    "WO-02",
+    "WO-03",
+    "WO-04",
+    "WO-05",
+    "WO-06"
+  ],
+  "candidate_ids_in_workorder_order": [
+    "WO-07",
+    "WO-08",
+    "WO-09",
+    "WO-10",
+    "WO-11"
+  ],
+  "block_readings": [
+    {
+      "id": "WO-01",
+      "label": "块01 低边唯一支持",
+      "role": "confirmed",
+      "group": "EDGE-LOW",
+      "order": 1,
+      "stops": -3,
+      "area": {
+        "x": 30,
+        "y": 0,
+        "width": 22,
+        "height": 16
+      },
+      "pixels": 352,
+      "accepted": [
+        352,
+        352,
+        352
+      ],
+      "median_transmission": [
+        0.6820461538461539,
+        0.4202461538461538,
+        0.2591230769230769
+      ],
+      "base_relative_density": [
+        0.08000008816346917,
+        0.09249959623128727,
+        0.10500784787214044
+      ]
+    },
+    {
+      "id": "WO-02",
+      "label": "块02 -1.5档",
+      "role": "confirmed",
+      "group": "stops:-1.5",
+      "order": 2,
+      "stops": -1.5,
+      "area": {
+        "x": 56,
+        "y": 0,
+        "width": 22,
+        "height": 16
+      },
+      "pixels": 352,
+      "accepted": [
+        352,
+        352,
+        352
+      ],
+      "median_transmission": [
+        0.39247692307692306,
+        0.2218153846153846,
+        0.12546153846153846
+      ],
+      "base_relative_density": [
+        0.3199997262705695,
+        0.370011679090111,
+        0.42000333114444843
+      ]
+    },
+    {
+      "id": "WO-03",
+      "label": "块03 零档重复试片A(+)",
+      "role": "confirmed",
+      "group": "DUP-ZERO",
+      "order": 3,
+      "stops": 0,
+      "area": {
+        "x": 82,
+        "y": 0,
+        "width": 22,
+        "height": 16
+      },
+      "pixels": 352,
+      "accepted": [
+        352,
+        352,
+        352
+      ],
+      "median_transmission": [
+        0.2196923076923077,
+        0.1138923076923077,
+        0.059092307692307694
+      ],
+      "base_relative_density": [
+        0.5719990015864167,
+        0.6595089508954528,
+        0.7469829893555668
+      ]
+    },
+    {
+      "id": "WO-04",
+      "label": "块04 零档重复试片B(-)",
+      "role": "confirmed",
+      "group": "DUP-ZERO",
+      "order": 4,
+      "stops": 0,
+      "area": {
+        "x": 108,
+        "y": 0,
+        "width": 22,
+        "height": 16
+      },
+      "pixels": 352,
+      "accepted": [
+        352,
+        352,
+        352
+      ],
+      "median_transmission": [
+        0.23216923076923077,
+        0.12036923076923077,
+        0.062446153846153846
+      ],
+      "base_relative_density": [
+        0.5480091899208036,
+        0.6354878584981096,
+        0.7230082452034576
+      ]
+    },
+    {
+      "id": "WO-05",
+      "label": "块05 +1.5档",
+      "role": "confirmed",
+      "group": "stops:1.5",
+      "order": 5,
+      "stops": 1.5,
+      "area": {
+        "x": 134,
+        "y": 0,
+        "width": 22,
+        "height": 16
+      },
+      "pixels": 352,
+      "accepted": [
+        352,
+        352,
+        352
+      ],
+      "median_transmission": [
+        0.12995384615384614,
+        0.0618,
+        0.029415384615384614
+      ],
+      "base_relative_density": [
+        0.8000247148439273,
+        0.9250148685459834,
+        1.049939408580662
+      ]
+    },
+    {
+      "id": "WO-06",
+      "label": "块06 高边+3档",
+      "role": "confirmed",
+      "group": "EDGE-HIGH",
+      "order": 6,
+      "stops": 3,
+      "area": {
+        "x": 160,
+        "y": 0,
+        "width": 22,
+        "height": 16
+      },
+      "pixels": 352,
+      "accepted": [
+        352,
+        352,
+        352
+      ],
+      "median_transmission": [
+        0.07478461538461538,
+        0.032615384615384616,
+        0.014246153846153846
+      ],
+      "base_relative_density": [
+        1.0400015879520301,
+        1.2025808393489033,
+        1.3648163098388089
+      ]
+    },
+    {
+      "id": "WO-07",
+      "label": "块07 备阶 内阶+0.7",
+      "role": "backup",
+      "group": "stops:0.7",
+      "order": 7,
+      "stops": 0.7,
+      "area": {
+        "x": 186,
+        "y": 0,
+        "width": 22,
+        "height": 16
+      },
+      "pixels": 352,
+      "accepted": [
+        352,
+        352,
+        352
+      ],
+      "median_transmission": [
+        0.1745076923076923,
+        0.0868923076923077,
+        0.04330769230769231
+      ],
+      "base_relative_density": [
+        0.6719992769443742,
+        0.7770220122339073,
+        0.881948897333378
+      ]
+    },
+    {
+      "id": "WO-08",
+      "label": "块08 备阶 低边支持A(+)",
+      "role": "backup",
+      "group": "EDGE-LOW",
+      "order": 8,
+      "stops": -3,
+      "area": {
+        "x": 212,
+        "y": 0,
+        "width": 22,
+        "height": 16
+      },
+      "pixels": 352,
+      "accepted": [
+        352,
+        352,
+        352
+      ],
+      "median_transmission": [
+        0.6796923076923077,
+        0.4188,
+        0.2582307692307692
+      ],
+      "base_relative_density": [
+        0.08150149749115611,
+        0.09399667062799447,
+        0.10650595093671185
+      ]
+    },
+    {
+      "id": "WO-09",
+      "label": "块09 备阶 低边支持B(-)",
+      "role": "backup",
+      "group": "EDGE-LOW",
+      "order": 9,
+      "stops": -3,
+      "area": {
+        "x": 238,
+        "y": 0,
+        "width": 22,
+        "height": 16
+      },
+      "pixels": 352,
+      "accepted": [
+        352,
+        352,
+        352
+      ],
+      "median_transmission": [
+        0.6859846153846154,
+        0.42267692307692306,
+        0.2606307692307692
+      ],
+      "base_relative_density": [
+        0.07749947651441375,
+        0.0899948063663138,
+        0.10248825406420144
+      ]
+    },
+    {
+      "id": "WO-10",
+      "label": "块10 备阶 零档重复锚",
+      "role": "backup",
+      "group": "DUP-ZERO",
+      "order": 10,
+      "stops": 0,
+      "area": {
+        "x": 264,
+        "y": 0,
+        "width": 22,
+        "height": 16
+      },
+      "pixels": 352,
+      "accepted": [
+        352,
+        352,
+        352
+      ],
+      "median_transmission": [
+        0.22584615384615384,
+        0.11709230769230769,
+        0.06073846153846154
+      ],
+      "base_relative_density": [
+        0.5600011534465206,
+        0.6474749783362616,
+        0.7350501525231439
+      ]
+    },
+    {
+      "id": "WO-11",
+      "label": "块11 备阶 高边+3",
+      "role": "backup",
+      "group": "EDGE-HIGH",
+      "order": 11,
+      "stops": 3,
+      "area": {
+        "x": 290,
+        "y": 0,
+        "width": 22,
+        "height": 16
+      },
+      "pixels": 352,
+      "accepted": [
+        352,
+        352,
+        352
+      ],
+      "median_transmission": [
+        0.07478461538461538,
+        0.032615384615384616,
+        0.014246153846153846
+      ],
+      "base_relative_density": [
+        1.0400015879520301,
+        1.2025808393489033,
+        1.3648163098388089
+      ]
+    }
+  ],
+  "base_median_transmission": [
+    0.82,
+    0.52,
+    0.33
+  ],
+  "chosen_roster_scenarios": null,
+  "max_roster_scenarios": [
+    {
+      "kind": "intact",
+      "survivor_ids": [
+        "WO-01",
+        "WO-02",
+        "WO-03",
+        "WO-04",
+        "WO-05",
+        "WO-06",
+        "WO-07",
+        "WO-08",
+        "WO-09",
+        "WO-10",
+        "WO-11"
+      ],
+      "ok": true,
+      "knots": [
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 42110,
+          "density": 0.10399524386185323,
+          "in_range": true,
+          "new_stops": -2.8500300507473506,
+          "new_state": "supported",
+          "approved_stops": -2.8500297258634175,
+          "approved_state": "supported",
+          "delta_stops": 3.2488393308938157e-7,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 25785,
+          "density": 0.12025282621384403,
+          "in_range": true,
+          "new_stops": -2.8499890723856764,
+          "new_state": "supported",
+          "approved_stops": -2.8499847231684106,
+          "approved_state": "supported",
+          "delta_stops": 0.000004349217265886551,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 15825,
+          "density": 0.1364968973030191,
+          "in_range": true,
+          "new_stops": -2.85004999546141,
+          "new_state": "supported",
+          "approved_stops": -2.850014774747528,
+          "approved_state": "supported",
+          "delta_stops": 0.000035220713881845,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 14840,
+          "density": 0.5600011534465206,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.000007209040753242135,
+          "approved_state": "supported",
+          "delta_stops": 0.000007209040753242135,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 7771,
+          "density": 0.6474749783362616,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": -0.00013525223642374407,
+          "approved_state": "supported",
+          "delta_stops": 0.00013525223642374407,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 4108,
+          "density": 0.7350501525231439,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.00023882153878041458,
+          "approved_state": "supported",
+          "delta_stops": 0.00023882153878041458,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 13064,
+          "density": 0.6160028546456672,
+          "in_range": true,
+          "new_stops": 0.35001649684026964,
+          "new_state": "supported",
+          "approved_stops": 0.35001784153541954,
+          "approved_state": "supported",
+          "delta_stops": 0.0000013446951498963244,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 6716,
+          "density": 0.7122777553791932,
+          "in_range": true,
+          "new_stops": 0.3501581052476458,
+          "new_state": "supported",
+          "approved_stops": 0.3501500290767203,
+          "approved_state": "supported",
+          "delta_stops": 0.000008076170925463977,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 3494,
+          "density": 0.8084617010287566,
+          "in_range": true,
+          "new_stops": 0.3498197620429824,
+          "new_state": "supported",
+          "approved_stops": 0.34981762394645993,
+          "approved_state": "supported",
+          "delta_stops": 0.0000021380965224415682,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 18472,
+          "density": 0.4639914293600857,
+          "in_range": true,
+          "new_stops": -0.6000572072601535,
+          "new_state": "supported",
+          "approved_stops": -0.6000535664994646,
+          "approved_state": "supported",
+          "delta_stops": 0.0000036407606889277133,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 9987,
+          "density": 0.5364957442256305,
+          "in_range": true,
+          "new_stops": -0.5999671005795413,
+          "new_state": "supported",
+          "approved_stops": -0.6000230041857809,
+          "approved_state": "supported",
+          "delta_stops": 0.00005590360623963786,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 5437,
+          "density": 0.6090402023436193,
+          "in_range": true,
+          "new_stops": -0.5999582044412547,
+          "new_state": "supported",
+          "approved_stops": -0.5998085602684792,
+          "approved_state": "supported",
+          "delta_stops": 0.00014964417277552045,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 10316,
+          "density": 0.7200045168248876,
+          "in_range": true,
+          "new_stops": 0.9999731345152054,
+          "new_state": "supported",
+          "approved_stops": 1.0000282301555474,
+          "approved_state": "supported",
+          "delta_stops": 0.000055095640342006647,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 5131,
+          "density": 0.8324729371386554,
+          "in_range": true,
+          "new_stops": 0.9997491975575763,
+          "new_state": "supported",
+          "approved_stops": 0.9998537142630023,
+          "approved_state": "supported",
+          "delta_stops": 0.00010451670542599434,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 2595,
+          "density": 0.9449283309700899,
+          "in_range": true,
+          "new_stops": 0.9999190045633253,
+          "new_state": "supported",
+          "approved_stops": 0.9996587189051898,
+          "approved_state": "supported",
+          "delta_stops": 0.0002602856581355173,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "kind": "lost",
+      "lost_id": "WO-01",
+      "lost_role": "confirmed",
+      "survivor_ids": [
+        "WO-02",
+        "WO-03",
+        "WO-04",
+        "WO-05",
+        "WO-06",
+        "WO-07",
+        "WO-08",
+        "WO-09",
+        "WO-10",
+        "WO-11"
+      ],
+      "ok": true,
+      "knots": [
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.07950048700278492
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.09199573849715413
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.10449710250045664
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 42110,
+          "density": 0.10399524386185323,
+          "in_range": true,
+          "new_stops": -2.8472255654509917,
+          "new_state": "supported",
+          "approved_stops": -2.8500297258634175,
+          "approved_state": "supported",
+          "delta_stops": 0.0028041604124258157,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 25785,
+          "density": 0.12025282621384403,
+          "in_range": true,
+          "new_stops": -2.847542441326803,
+          "new_state": "supported",
+          "approved_stops": -2.8499847231684106,
+          "approved_state": "supported",
+          "delta_stops": 0.002442281841607663,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 15825,
+          "density": 0.1364968973030191,
+          "in_range": true,
+          "new_stops": -2.847864517888789,
+          "new_state": "supported",
+          "approved_stops": -2.850014774747528,
+          "approved_state": "supported",
+          "delta_stops": 0.0021502568587390414,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 14840,
+          "density": 0.5600011534465206,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.000007209040753242135,
+          "approved_state": "supported",
+          "delta_stops": 0.000007209040753242135,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 7771,
+          "density": 0.6474749783362616,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": -0.00013525223642374407,
+          "approved_state": "supported",
+          "delta_stops": 0.00013525223642374407,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 4108,
+          "density": 0.7350501525231439,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.00023882153878041458,
+          "approved_state": "supported",
+          "delta_stops": 0.00023882153878041458,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 13064,
+          "density": 0.6160028546456672,
+          "in_range": true,
+          "new_stops": 0.35001649684026964,
+          "new_state": "supported",
+          "approved_stops": 0.35001784153541954,
+          "approved_state": "supported",
+          "delta_stops": 0.0000013446951498963244,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 6716,
+          "density": 0.7122777553791932,
+          "in_range": true,
+          "new_stops": 0.3501581052476458,
+          "new_state": "supported",
+          "approved_stops": 0.3501500290767203,
+          "approved_state": "supported",
+          "delta_stops": 0.000008076170925463977,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 3494,
+          "density": 0.8084617010287566,
+          "in_range": true,
+          "new_stops": 0.3498197620429824,
+          "new_state": "supported",
+          "approved_stops": 0.34981762394645993,
+          "approved_state": "supported",
+          "delta_stops": 0.0000021380965224415682,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 18472,
+          "density": 0.4639914293600857,
+          "in_range": true,
+          "new_stops": -0.6000572072601535,
+          "new_state": "supported",
+          "approved_stops": -0.6000535664994646,
+          "approved_state": "supported",
+          "delta_stops": 0.0000036407606889277133,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 9987,
+          "density": 0.5364957442256305,
+          "in_range": true,
+          "new_stops": -0.5999671005795413,
+          "new_state": "supported",
+          "approved_stops": -0.6000230041857809,
+          "approved_state": "supported",
+          "delta_stops": 0.00005590360623963786,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 5437,
+          "density": 0.6090402023436193,
+          "in_range": true,
+          "new_stops": -0.5999582044412547,
+          "new_state": "supported",
+          "approved_stops": -0.5998085602684792,
+          "approved_state": "supported",
+          "delta_stops": 0.00014964417277552045,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 10316,
+          "density": 0.7200045168248876,
+          "in_range": true,
+          "new_stops": 0.9999731345152054,
+          "new_state": "supported",
+          "approved_stops": 1.0000282301555474,
+          "approved_state": "supported",
+          "delta_stops": 0.000055095640342006647,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 5131,
+          "density": 0.8324729371386554,
+          "in_range": true,
+          "new_stops": 0.9997491975575763,
+          "new_state": "supported",
+          "approved_stops": 0.9998537142630023,
+          "approved_state": "supported",
+          "delta_stops": 0.00010451670542599434,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 2595,
+          "density": 0.9449283309700899,
+          "in_range": true,
+          "new_stops": 0.9999190045633253,
+          "new_state": "supported",
+          "approved_stops": 0.9996587189051898,
+          "approved_state": "supported",
+          "delta_stops": 0.0002602856581355173,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "kind": "lost",
+      "lost_id": "WO-02",
+      "lost_role": "confirmed",
+      "survivor_ids": [
+        "WO-01",
+        "WO-03",
+        "WO-04",
+        "WO-05",
+        "WO-06",
+        "WO-07",
+        "WO-08",
+        "WO-09",
+        "WO-10",
+        "WO-11"
+      ],
+      "ok": true,
+      "knots": [
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 42110,
+          "density": 0.10399524386185323,
+          "in_range": true,
+          "new_stops": -2.85003060971812,
+          "new_state": "supported",
+          "approved_stops": -2.8500297258634175,
+          "approved_state": "supported",
+          "delta_stops": 8.838547023160004e-7,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 25785,
+          "density": 0.12025282621384403,
+          "in_range": true,
+          "new_stops": -2.8499758860800757,
+          "new_state": "supported",
+          "approved_stops": -2.8499847231684106,
+          "approved_state": "supported",
+          "delta_stops": 0.000008837088334878729,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 15825,
+          "density": 0.1364968973030191,
+          "in_range": true,
+          "new_stops": -2.8500622139255176,
+          "new_state": "supported",
+          "approved_stops": -2.850014774747528,
+          "approved_state": "supported",
+          "delta_stops": 0.000047439177989438974,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 14840,
+          "density": 0.5600011534465206,
+          "in_range": true,
+          "new_stops": -4.440892098500626e-16,
+          "new_state": "supported",
+          "approved_stops": 0.000007209040753242135,
+          "approved_state": "supported",
+          "delta_stops": 0.0000072090407536862244,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 7771,
+          "density": 0.6474749783362616,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": -0.00013525223642374407,
+          "approved_state": "supported",
+          "delta_stops": 0.00013525223642374407,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 4108,
+          "density": 0.7350501525231439,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.00023882153878041458,
+          "approved_state": "supported",
+          "delta_stops": 0.00023882153878041458,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 13064,
+          "density": 0.6160028546456672,
+          "in_range": true,
+          "new_stops": 0.35001649684026964,
+          "new_state": "supported",
+          "approved_stops": 0.35001784153541954,
+          "approved_state": "supported",
+          "delta_stops": 0.0000013446951498963244,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 6716,
+          "density": 0.7122777553791932,
+          "in_range": true,
+          "new_stops": 0.3501581052476458,
+          "new_state": "supported",
+          "approved_stops": 0.3501500290767203,
+          "approved_state": "supported",
+          "delta_stops": 0.000008076170925463977,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 3494,
+          "density": 0.8084617010287566,
+          "in_range": true,
+          "new_stops": 0.3498197620429824,
+          "new_state": "supported",
+          "approved_stops": 0.34981762394645993,
+          "approved_state": "supported",
+          "delta_stops": 0.0000021380965224415682,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 18472,
+          "density": 0.4639914293600857,
+          "in_range": true,
+          "new_stops": -0.6000594438044775,
+          "new_state": "supported",
+          "approved_stops": -0.6000535664994646,
+          "approved_state": "supported",
+          "delta_stops": 0.0000058773050128912985,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 9987,
+          "density": 0.5364957442256305,
+          "in_range": true,
+          "new_stops": -0.5999143620913219,
+          "new_state": "supported",
+          "approved_stops": -0.6000230041857809,
+          "approved_state": "supported",
+          "delta_stops": 0.00010864209445904383,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 5437,
+          "density": 0.6090402023436193,
+          "in_range": true,
+          "new_stops": -0.6000070911872721,
+          "new_state": "supported",
+          "approved_stops": -0.5998085602684792,
+          "approved_state": "supported",
+          "delta_stops": 0.0001985309187929607,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 10316,
+          "density": 0.7200045168248876,
+          "in_range": true,
+          "new_stops": 0.9999731345152054,
+          "new_state": "supported",
+          "approved_stops": 1.0000282301555474,
+          "approved_state": "supported",
+          "delta_stops": 0.000055095640342006647,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 5131,
+          "density": 0.8324729371386554,
+          "in_range": true,
+          "new_stops": 0.9997491975575763,
+          "new_state": "supported",
+          "approved_stops": 0.9998537142630023,
+          "approved_state": "supported",
+          "delta_stops": 0.00010451670542599434,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 2595,
+          "density": 0.9449283309700899,
+          "in_range": true,
+          "new_stops": 0.9999190045633253,
+          "new_state": "supported",
+          "approved_stops": 0.9996587189051898,
+          "approved_state": "supported",
+          "delta_stops": 0.0002602856581355173,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "kind": "lost",
+      "lost_id": "WO-03",
+      "lost_role": "confirmed",
+      "survivor_ids": [
+        "WO-01",
+        "WO-02",
+        "WO-04",
+        "WO-05",
+        "WO-06",
+        "WO-07",
+        "WO-08",
+        "WO-09",
+        "WO-10",
+        "WO-11"
+      ],
+      "ok": false,
+      "knots": [
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.554005171683662
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.6414814184171855
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.7290291988633008
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 42110,
+          "density": 0.10399524386185323,
+          "in_range": true,
+          "new_stops": -2.8500300507473506,
+          "new_state": "supported",
+          "approved_stops": -2.8500297258634175,
+          "approved_state": "supported",
+          "delta_stops": 3.2488393308938157e-7,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 25785,
+          "density": 0.12025282621384403,
+          "in_range": true,
+          "new_stops": -2.8499890723856764,
+          "new_state": "supported",
+          "approved_stops": -2.8499847231684106,
+          "approved_state": "supported",
+          "delta_stops": 0.000004349217265886551,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 15825,
+          "density": 0.1364968973030191,
+          "in_range": true,
+          "new_stops": -2.85004999546141,
+          "new_state": "supported",
+          "approved_stops": -2.850014774747528,
+          "approved_state": "supported",
+          "delta_stops": 0.000035220713881845,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 14840,
+          "density": 0.5600011534465206,
+          "in_range": true,
+          "new_stops": 0.0355711603111625,
+          "new_state": "supported",
+          "approved_stops": 0.000007209040753242135,
+          "approved_state": "supported",
+          "delta_stops": 0.03556395127040926,
+          "tolerance_stops": 0.03,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "换算档差 0.0356 停 \u003e 容差 0.0300 停（新 0.0356 vs 批准 0.0000）"
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 7771,
+          "density": 0.6474749783362616,
+          "in_range": true,
+          "new_stops": 0.030953766876854357,
+          "new_state": "supported",
+          "approved_stops": -0.00013525223642374407,
+          "approved_state": "supported",
+          "delta_stops": 0.0310890191132781,
+          "tolerance_stops": 0.03,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "换算档差 0.0311 停 \u003e 容差 0.0300 停（新 0.0310 vs 批准 -0.0001）"
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 4108,
+          "density": 0.7350501525231439,
+          "in_range": true,
+          "new_stops": 0.027561312270798742,
+          "new_state": "supported",
+          "approved_stops": 0.00023882153878041458,
+          "approved_state": "supported",
+          "delta_stops": 0.027322490732018326,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 13064,
+          "density": 0.6160028546456672,
+          "in_range": true,
+          "new_stops": 0.3678012386933511,
+          "new_state": "supported",
+          "approved_stops": 0.35001784153541954,
+          "approved_state": "supported",
+          "delta_stops": 0.017783397157931535,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 6716,
+          "density": 0.7122777553791932,
+          "in_range": true,
+          "new_stops": 0.3656279973246763,
+          "new_state": "supported",
+          "approved_stops": 0.3501500290767203,
+          "approved_state": "supported",
+          "delta_stops": 0.015477968247955998,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 3494,
+          "density": 0.8084617010287566,
+          "in_range": true,
+          "new_stops": 0.3636075147421195,
+          "new_state": "supported",
+          "approved_stops": 0.34981762394645993,
+          "approved_state": "supported",
+          "delta_stops": 0.013789890795659565,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 18472,
+          "density": 0.4639914293600857,
+          "in_range": true,
+          "new_stops": -0.5769977414286708,
+          "new_state": "supported",
+          "approved_stops": -0.6000535664994646,
+          "approved_state": "supported",
+          "delta_stops": 0.023055825070793845,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 9987,
+          "density": 0.5364957442256305,
+          "in_range": true,
+          "new_stops": -0.5800960050932156,
+          "new_state": "supported",
+          "approved_stops": -0.6000230041857809,
+          "approved_state": "supported",
+          "delta_stops": 0.019926999092565345,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 5437,
+          "density": 0.6090402023436193,
+          "in_range": true,
+          "new_stops": -0.5824220998329782,
+          "new_state": "supported",
+          "approved_stops": -0.5998085602684792,
+          "approved_state": "supported",
+          "delta_stops": 0.01738646043550096,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 10316,
+          "density": 0.7200045168248876,
+          "in_range": true,
+          "new_stops": 0.9999731345152054,
+          "new_state": "supported",
+          "approved_stops": 1.0000282301555474,
+          "approved_state": "supported",
+          "delta_stops": 0.000055095640342006647,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 5131,
+          "density": 0.8324729371386554,
+          "in_range": true,
+          "new_stops": 0.9997491975575763,
+          "new_state": "supported",
+          "approved_stops": 0.9998537142630023,
+          "approved_state": "supported",
+          "delta_stops": 0.00010451670542599434,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 2595,
+          "density": 0.9449283309700899,
+          "in_range": true,
+          "new_stops": 0.9999190045633253,
+          "new_state": "supported",
+          "approved_stops": 0.9996587189051898,
+          "approved_state": "supported",
+          "delta_stops": 0.0002602856581355173,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        }
+      ],
+      "failures": [
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 14840,
+          "density": 0.5600011534465206,
+          "in_range": true,
+          "new_stops": 0.0355711603111625,
+          "new_state": "supported",
+          "approved_stops": 0.000007209040753242135,
+          "approved_state": "supported",
+          "delta_stops": 0.03556395127040926,
+          "tolerance_stops": 0.03,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "换算档差 0.0356 停 \u003e 容差 0.0300 停（新 0.0356 vs 批准 0.0000）"
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 7771,
+          "density": 0.6474749783362616,
+          "in_range": true,
+          "new_stops": 0.030953766876854357,
+          "new_state": "supported",
+          "approved_stops": -0.00013525223642374407,
+          "approved_state": "supported",
+          "delta_stops": 0.0310890191132781,
+          "tolerance_stops": 0.03,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "换算档差 0.0311 停 \u003e 容差 0.0300 停（新 0.0310 vs 批准 -0.0001）"
+        }
+      ]
+    },
+    {
+      "kind": "lost",
+      "lost_id": "WO-04",
+      "lost_role": "confirmed",
+      "survivor_ids": [
+        "WO-01",
+        "WO-02",
+        "WO-03",
+        "WO-05",
+        "WO-06",
+        "WO-07",
+        "WO-08",
+        "WO-09",
+        "WO-10",
+        "WO-11"
+      ],
+      "ok": false,
+      "knots": [
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.5660000775164686
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.6534919646158572
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.7410165709393554
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 42110,
+          "density": 0.10399524386185323,
+          "in_range": true,
+          "new_stops": -2.8500300507473506,
+          "new_state": "supported",
+          "approved_stops": -2.8500297258634175,
+          "approved_state": "supported",
+          "delta_stops": 3.2488393308938157e-7,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 25785,
+          "density": 0.12025282621384403,
+          "in_range": true,
+          "new_stops": -2.8499890723856764,
+          "new_state": "supported",
+          "approved_stops": -2.8499847231684106,
+          "approved_state": "supported",
+          "delta_stops": 0.000004349217265886551,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 15825,
+          "density": 0.1364968973030191,
+          "in_range": true,
+          "new_stops": -2.85004999546141,
+          "new_state": "supported",
+          "approved_stops": -2.850014774747528,
+          "approved_state": "supported",
+          "delta_stops": 0.000035220713881845,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 14840,
+          "density": 0.5600011534465206,
+          "in_range": true,
+          "new_stops": -0.03657875307636216,
+          "new_state": "supported",
+          "approved_stops": 0.000007209040753242135,
+          "approved_state": "supported",
+          "delta_stops": 0.0365859621171154,
+          "tolerance_stops": 0.03,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "换算档差 0.0366 停 \u003e 容差 0.0300 停（新 -0.0366 vs 批准 0.0000）"
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 7771,
+          "density": 0.6474749783362616,
+          "in_range": true,
+          "new_stops": -0.03183812025113042,
+          "new_state": "supported",
+          "approved_stops": -0.00013525223642374407,
+          "approved_state": "supported",
+          "delta_stops": 0.031702868014706675,
+          "tolerance_stops": 0.03,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "换算档差 0.0317 停 \u003e 容差 0.0300 停（新 -0.0318 vs 批准 -0.0001）"
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 4108,
+          "density": 0.7350501525231439,
+          "in_range": true,
+          "new_stops": -0.02787930999367849,
+          "new_state": "supported",
+          "approved_stops": 0.00023882153878041458,
+          "approved_state": "supported",
+          "delta_stops": 0.028118131532458908,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 13064,
+          "density": 0.6160028546456672,
+          "in_range": true,
+          "new_stops": 0.3302095127071713,
+          "new_state": "supported",
+          "approved_stops": 0.35001784153541954,
+          "approved_state": "supported",
+          "delta_stops": 0.019808328828248234,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 6716,
+          "density": 0.7122777553791932,
+          "in_range": true,
+          "new_stops": 0.3331177663071054,
+          "new_state": "supported",
+          "approved_stops": 0.3501500290767203,
+          "approved_state": "supported",
+          "delta_stops": 0.017032262769614948,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 3494,
+          "density": 0.8084617010287566,
+          "in_range": true,
+          "new_stops": 0.3349947614615069,
+          "new_state": "supported",
+          "approved_stops": 0.34981762394645993,
+          "approved_state": "supported",
+          "delta_stops": 0.014822862484953014,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 18472,
+          "density": 0.4639914293600857,
+          "in_range": true,
+          "new_stops": -0.6220030640591419,
+          "new_state": "supported",
+          "approved_stops": -0.6000535664994646,
+          "approved_state": "supported",
+          "delta_stops": 0.021949497559677233,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 9987,
+          "density": 0.5364957442256305,
+          "in_range": true,
+          "new_stops": -0.6190706710340228,
+          "new_state": "supported",
+          "approved_stops": -0.6000230041857809,
+          "approved_state": "supported",
+          "delta_stops": 0.019047666848241884,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 5437,
+          "density": 0.6090402023436193,
+          "in_range": true,
+          "new_stops": -0.6166865672583541,
+          "new_state": "supported",
+          "approved_stops": -0.5998085602684792,
+          "approved_state": "supported",
+          "delta_stops": 0.01687800698987496,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 10316,
+          "density": 0.7200045168248876,
+          "in_range": true,
+          "new_stops": 0.9999731345152054,
+          "new_state": "supported",
+          "approved_stops": 1.0000282301555474,
+          "approved_state": "supported",
+          "delta_stops": 0.000055095640342006647,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 5131,
+          "density": 0.8324729371386554,
+          "in_range": true,
+          "new_stops": 0.9997491975575763,
+          "new_state": "supported",
+          "approved_stops": 0.9998537142630023,
+          "approved_state": "supported",
+          "delta_stops": 0.00010451670542599434,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 2595,
+          "density": 0.9449283309700899,
+          "in_range": true,
+          "new_stops": 0.9999190045633253,
+          "new_state": "supported",
+          "approved_stops": 0.9996587189051898,
+          "approved_state": "supported",
+          "delta_stops": 0.0002602856581355173,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        }
+      ],
+      "failures": [
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 14840,
+          "density": 0.5600011534465206,
+          "in_range": true,
+          "new_stops": -0.03657875307636216,
+          "new_state": "supported",
+          "approved_stops": 0.000007209040753242135,
+          "approved_state": "supported",
+          "delta_stops": 0.0365859621171154,
+          "tolerance_stops": 0.03,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "换算档差 0.0366 停 \u003e 容差 0.0300 停（新 -0.0366 vs 批准 0.0000）"
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 7771,
+          "density": 0.6474749783362616,
+          "in_range": true,
+          "new_stops": -0.03183812025113042,
+          "new_state": "supported",
+          "approved_stops": -0.00013525223642374407,
+          "approved_state": "supported",
+          "delta_stops": 0.031702868014706675,
+          "tolerance_stops": 0.03,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "换算档差 0.0317 停 \u003e 容差 0.0300 停（新 -0.0318 vs 批准 -0.0001）"
+        }
+      ]
+    },
+    {
+      "kind": "lost",
+      "lost_id": "WO-05",
+      "lost_role": "confirmed",
+      "survivor_ids": [
+        "WO-01",
+        "WO-02",
+        "WO-03",
+        "WO-04",
+        "WO-06",
+        "WO-07",
+        "WO-08",
+        "WO-09",
+        "WO-10",
+        "WO-11"
+      ],
+      "ok": true,
+      "knots": [
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 42110,
+          "density": 0.10399524386185323,
+          "in_range": true,
+          "new_stops": -2.8500300507473506,
+          "new_state": "supported",
+          "approved_stops": -2.8500297258634175,
+          "approved_state": "supported",
+          "delta_stops": 3.2488393308938157e-7,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 25785,
+          "density": 0.12025282621384403,
+          "in_range": true,
+          "new_stops": -2.8499890723856764,
+          "new_state": "supported",
+          "approved_stops": -2.8499847231684106,
+          "approved_state": "supported",
+          "delta_stops": 0.000004349217265886551,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 15825,
+          "density": 0.1364968973030191,
+          "in_range": true,
+          "new_stops": -2.85004999546141,
+          "new_state": "supported",
+          "approved_stops": -2.850014774747528,
+          "approved_state": "supported",
+          "delta_stops": 0.000035220713881845,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 14840,
+          "density": 0.5600011534465206,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.000007209040753242135,
+          "approved_state": "supported",
+          "delta_stops": 0.000007209040753242135,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 7771,
+          "density": 0.6474749783362616,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": -0.00013525223642374407,
+          "approved_state": "supported",
+          "delta_stops": 0.00013525223642374407,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 4108,
+          "density": 0.7350501525231439,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.00023882153878041458,
+          "approved_state": "supported",
+          "delta_stops": 0.00023882153878041458,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 13064,
+          "density": 0.6160028546456672,
+          "in_range": true,
+          "new_stops": 0.35001649684026964,
+          "new_state": "supported",
+          "approved_stops": 0.35001784153541954,
+          "approved_state": "supported",
+          "delta_stops": 0.0000013446951498963244,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 6716,
+          "density": 0.7122777553791932,
+          "in_range": true,
+          "new_stops": 0.3501581052476458,
+          "new_state": "supported",
+          "approved_stops": 0.3501500290767203,
+          "approved_state": "supported",
+          "delta_stops": 0.000008076170925463977,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 3494,
+          "density": 0.8084617010287566,
+          "in_range": true,
+          "new_stops": 0.3498197620429824,
+          "new_state": "supported",
+          "approved_stops": 0.34981762394645993,
+          "approved_state": "supported",
+          "delta_stops": 0.0000021380965224415682,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 18472,
+          "density": 0.4639914293600857,
+          "in_range": true,
+          "new_stops": -0.6000572072601535,
+          "new_state": "supported",
+          "approved_stops": -0.6000535664994646,
+          "approved_state": "supported",
+          "delta_stops": 0.0000036407606889277133,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 9987,
+          "density": 0.5364957442256305,
+          "in_range": true,
+          "new_stops": -0.5999671005795413,
+          "new_state": "supported",
+          "approved_stops": -0.6000230041857809,
+          "approved_state": "supported",
+          "delta_stops": 0.00005590360623963786,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 5437,
+          "density": 0.6090402023436193,
+          "in_range": true,
+          "new_stops": -0.5999582044412547,
+          "new_state": "supported",
+          "approved_stops": -0.5998085602684792,
+          "approved_state": "supported",
+          "delta_stops": 0.00014964417277552045,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 10316,
+          "density": 0.7200045168248876,
+          "in_range": true,
+          "new_stops": 1.0000308650857463,
+          "new_state": "supported",
+          "approved_stops": 1.0000282301555474,
+          "approved_state": "supported",
+          "delta_stops": 0.0000026349301989192497,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 5131,
+          "density": 0.8324729371386554,
+          "in_range": true,
+          "new_stops": 0.9996932953912319,
+          "new_state": "supported",
+          "approved_stops": 0.9998537142630023,
+          "approved_state": "supported",
+          "delta_stops": 0.00016041887177042913,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 2595,
+          "density": 0.9449283309700899,
+          "in_range": true,
+          "new_stops": 0.9999844131390998,
+          "new_state": "supported",
+          "approved_stops": 0.9996587189051898,
+          "approved_state": "supported",
+          "delta_stops": 0.0003256942339100455,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "kind": "lost",
+      "lost_id": "WO-06",
+      "lost_role": "confirmed",
+      "survivor_ids": [
+        "WO-01",
+        "WO-02",
+        "WO-03",
+        "WO-04",
+        "WO-05",
+        "WO-07",
+        "WO-08",
+        "WO-09",
+        "WO-10",
+        "WO-11"
+      ],
+      "ok": true,
+      "knots": [
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 42110,
+          "density": 0.10399524386185323,
+          "in_range": true,
+          "new_stops": -2.8500300507473506,
+          "new_state": "supported",
+          "approved_stops": -2.8500297258634175,
+          "approved_state": "supported",
+          "delta_stops": 3.2488393308938157e-7,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 25785,
+          "density": 0.12025282621384403,
+          "in_range": true,
+          "new_stops": -2.8499890723856764,
+          "new_state": "supported",
+          "approved_stops": -2.8499847231684106,
+          "approved_state": "supported",
+          "delta_stops": 0.000004349217265886551,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 15825,
+          "density": 0.1364968973030191,
+          "in_range": true,
+          "new_stops": -2.85004999546141,
+          "new_state": "supported",
+          "approved_stops": -2.850014774747528,
+          "approved_state": "supported",
+          "delta_stops": 0.000035220713881845,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 14840,
+          "density": 0.5600011534465206,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.000007209040753242135,
+          "approved_state": "supported",
+          "delta_stops": 0.000007209040753242135,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 7771,
+          "density": 0.6474749783362616,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": -0.00013525223642374407,
+          "approved_state": "supported",
+          "delta_stops": 0.00013525223642374407,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 4108,
+          "density": 0.7350501525231439,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.00023882153878041458,
+          "approved_state": "supported",
+          "delta_stops": 0.00023882153878041458,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 13064,
+          "density": 0.6160028546456672,
+          "in_range": true,
+          "new_stops": 0.35001649684026964,
+          "new_state": "supported",
+          "approved_stops": 0.35001784153541954,
+          "approved_state": "supported",
+          "delta_stops": 0.0000013446951498963244,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 6716,
+          "density": 0.7122777553791932,
+          "in_range": true,
+          "new_stops": 0.3501581052476458,
+          "new_state": "supported",
+          "approved_stops": 0.3501500290767203,
+          "approved_state": "supported",
+          "delta_stops": 0.000008076170925463977,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 3494,
+          "density": 0.8084617010287566,
+          "in_range": true,
+          "new_stops": 0.3498197620429824,
+          "new_state": "supported",
+          "approved_stops": 0.34981762394645993,
+          "approved_state": "supported",
+          "delta_stops": 0.0000021380965224415682,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 18472,
+          "density": 0.4639914293600857,
+          "in_range": true,
+          "new_stops": -0.6000572072601535,
+          "new_state": "supported",
+          "approved_stops": -0.6000535664994646,
+          "approved_state": "supported",
+          "delta_stops": 0.0000036407606889277133,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 9987,
+          "density": 0.5364957442256305,
+          "in_range": true,
+          "new_stops": -0.5999671005795413,
+          "new_state": "supported",
+          "approved_stops": -0.6000230041857809,
+          "approved_state": "supported",
+          "delta_stops": 0.00005590360623963786,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 5437,
+          "density": 0.6090402023436193,
+          "in_range": true,
+          "new_stops": -0.5999582044412547,
+          "new_state": "supported",
+          "approved_stops": -0.5998085602684792,
+          "approved_state": "supported",
+          "delta_stops": 0.00014964417277552045,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 10316,
+          "density": 0.7200045168248876,
+          "in_range": true,
+          "new_stops": 0.9999731345152054,
+          "new_state": "supported",
+          "approved_stops": 1.0000282301555474,
+          "approved_state": "supported",
+          "delta_stops": 0.000055095640342006647,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 5131,
+          "density": 0.8324729371386554,
+          "in_range": true,
+          "new_stops": 0.9997491975575763,
+          "new_state": "supported",
+          "approved_stops": 0.9998537142630023,
+          "approved_state": "supported",
+          "delta_stops": 0.00010451670542599434,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 2595,
+          "density": 0.9449283309700899,
+          "in_range": true,
+          "new_stops": 0.9999190045633253,
+          "new_state": "supported",
+          "approved_stops": 0.9996587189051898,
+          "approved_state": "supported",
+          "delta_stops": 0.0002602856581355173,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "kind": "lost",
+      "lost_id": "WO-07",
+      "lost_role": "backup",
+      "survivor_ids": [
+        "WO-01",
+        "WO-02",
+        "WO-03",
+        "WO-04",
+        "WO-05",
+        "WO-06",
+        "WO-08",
+        "WO-09",
+        "WO-10",
+        "WO-11"
+      ],
+      "ok": true,
+      "knots": [
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 42110,
+          "density": 0.10399524386185323,
+          "in_range": true,
+          "new_stops": -2.8500300507473506,
+          "new_state": "supported",
+          "approved_stops": -2.8500297258634175,
+          "approved_state": "supported",
+          "delta_stops": 3.2488393308938157e-7,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 25785,
+          "density": 0.12025282621384403,
+          "in_range": true,
+          "new_stops": -2.8499890723856764,
+          "new_state": "supported",
+          "approved_stops": -2.8499847231684106,
+          "approved_state": "supported",
+          "delta_stops": 0.000004349217265886551,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 15825,
+          "density": 0.1364968973030191,
+          "in_range": true,
+          "new_stops": -2.85004999546141,
+          "new_state": "supported",
+          "approved_stops": -2.850014774747528,
+          "approved_state": "supported",
+          "delta_stops": 0.000035220713881845,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 14840,
+          "density": 0.5600011534465206,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.000007209040753242135,
+          "approved_state": "supported",
+          "delta_stops": 0.000007209040753242135,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 7771,
+          "density": 0.6474749783362616,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": -0.00013525223642374407,
+          "approved_state": "supported",
+          "delta_stops": 0.00013525223642374407,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 4108,
+          "density": 0.7350501525231439,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.00023882153878041458,
+          "approved_state": "supported",
+          "delta_stops": 0.00023882153878041458,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 13064,
+          "density": 0.6160028546456672,
+          "in_range": true,
+          "new_stops": 0.3499762744526441,
+          "new_state": "supported",
+          "approved_stops": 0.35001784153541954,
+          "approved_state": "supported",
+          "delta_stops": 0.00004156708277541776,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 6716,
+          "density": 0.7122777553791932,
+          "in_range": true,
+          "new_stops": 0.3502349355652826,
+          "new_state": "supported",
+          "approved_stops": 0.3501500290767203,
+          "approved_state": "supported",
+          "delta_stops": 0.00008490648856229743,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 3494,
+          "density": 0.8084617010287566,
+          "in_range": true,
+          "new_stops": 0.3497017463762082,
+          "new_state": "supported",
+          "approved_stops": 0.34981762394645993,
+          "approved_state": "supported",
+          "delta_stops": 0.00011587757025172118,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 18472,
+          "density": 0.4639914293600857,
+          "in_range": true,
+          "new_stops": -0.6000572072601535,
+          "new_state": "supported",
+          "approved_stops": -0.6000535664994646,
+          "approved_state": "supported",
+          "delta_stops": 0.0000036407606889277133,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 9987,
+          "density": 0.5364957442256305,
+          "in_range": true,
+          "new_stops": -0.5999671005795413,
+          "new_state": "supported",
+          "approved_stops": -0.6000230041857809,
+          "approved_state": "supported",
+          "delta_stops": 0.00005590360623963786,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 5437,
+          "density": 0.6090402023436193,
+          "in_range": true,
+          "new_stops": -0.5999582044412547,
+          "new_state": "supported",
+          "approved_stops": -0.5998085602684792,
+          "approved_state": "supported",
+          "delta_stops": 0.00014964417277552045,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 10316,
+          "density": 0.7200045168248876,
+          "in_range": true,
+          "new_stops": 0.9999228561989982,
+          "new_state": "supported",
+          "approved_stops": 1.0000282301555474,
+          "approved_state": "supported",
+          "delta_stops": 0.0001053739565491929,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 5131,
+          "density": 0.8324729371386554,
+          "in_range": true,
+          "new_stops": 0.999845240242408,
+          "new_state": "supported",
+          "approved_stops": 0.9998537142630023,
+          "approved_state": "supported",
+          "delta_stops": 0.000008474020594340104,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 2595,
+          "density": 0.9449283309700899,
+          "in_range": true,
+          "new_stops": 0.9997713850640687,
+          "new_state": "supported",
+          "approved_stops": 0.9996587189051898,
+          "approved_state": "supported",
+          "delta_stops": 0.00011266615887894904,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "kind": "lost",
+      "lost_id": "WO-08",
+      "lost_role": "backup",
+      "survivor_ids": [
+        "WO-01",
+        "WO-02",
+        "WO-03",
+        "WO-04",
+        "WO-05",
+        "WO-06",
+        "WO-07",
+        "WO-09",
+        "WO-10",
+        "WO-11"
+      ],
+      "ok": true,
+      "knots": [
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.07874978233894145
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.09124720129880054
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.10374805096817094
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 42110,
+          "density": 0.10399524386185323,
+          "in_range": true,
+          "new_stops": -2.843033363377279,
+          "new_state": "supported",
+          "approved_stops": -2.8500297258634175,
+          "approved_state": "supported",
+          "delta_stops": 0.006996362486138441,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 25785,
+          "density": 0.12025282621384403,
+          "in_range": true,
+          "new_stops": -2.8439240260549385,
+          "new_state": "supported",
+          "approved_stops": -2.8499847231684106,
+          "approved_state": "supported",
+          "delta_stops": 0.006060697113472013,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 15825,
+          "density": 0.1364968973030191,
+          "in_range": true,
+          "new_stops": -2.8446720969373493,
+          "new_state": "supported",
+          "approved_stops": -2.850014774747528,
+          "approved_state": "supported",
+          "delta_stops": 0.005342677810178831,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 14840,
+          "density": 0.5600011534465206,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.000007209040753242135,
+          "approved_state": "supported",
+          "delta_stops": 0.000007209040753242135,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 7771,
+          "density": 0.6474749783362616,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": -0.00013525223642374407,
+          "approved_state": "supported",
+          "delta_stops": 0.00013525223642374407,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 4108,
+          "density": 0.7350501525231439,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.00023882153878041458,
+          "approved_state": "supported",
+          "delta_stops": 0.00023882153878041458,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 13064,
+          "density": 0.6160028546456672,
+          "in_range": true,
+          "new_stops": 0.35001649684026964,
+          "new_state": "supported",
+          "approved_stops": 0.35001784153541954,
+          "approved_state": "supported",
+          "delta_stops": 0.0000013446951498963244,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 6716,
+          "density": 0.7122777553791932,
+          "in_range": true,
+          "new_stops": 0.3501581052476458,
+          "new_state": "supported",
+          "approved_stops": 0.3501500290767203,
+          "approved_state": "supported",
+          "delta_stops": 0.000008076170925463977,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 3494,
+          "density": 0.8084617010287566,
+          "in_range": true,
+          "new_stops": 0.3498197620429824,
+          "new_state": "supported",
+          "approved_stops": 0.34981762394645993,
+          "approved_state": "supported",
+          "delta_stops": 0.0000021380965224415682,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 18472,
+          "density": 0.4639914293600857,
+          "in_range": true,
+          "new_stops": -0.6000572072601535,
+          "new_state": "supported",
+          "approved_stops": -0.6000535664994646,
+          "approved_state": "supported",
+          "delta_stops": 0.0000036407606889277133,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 9987,
+          "density": 0.5364957442256305,
+          "in_range": true,
+          "new_stops": -0.5999671005795413,
+          "new_state": "supported",
+          "approved_stops": -0.6000230041857809,
+          "approved_state": "supported",
+          "delta_stops": 0.00005590360623963786,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 5437,
+          "density": 0.6090402023436193,
+          "in_range": true,
+          "new_stops": -0.5999582044412547,
+          "new_state": "supported",
+          "approved_stops": -0.5998085602684792,
+          "approved_state": "supported",
+          "delta_stops": 0.00014964417277552045,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 10316,
+          "density": 0.7200045168248876,
+          "in_range": true,
+          "new_stops": 0.9999731345152054,
+          "new_state": "supported",
+          "approved_stops": 1.0000282301555474,
+          "approved_state": "supported",
+          "delta_stops": 0.000055095640342006647,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 5131,
+          "density": 0.8324729371386554,
+          "in_range": true,
+          "new_stops": 0.9997491975575763,
+          "new_state": "supported",
+          "approved_stops": 0.9998537142630023,
+          "approved_state": "supported",
+          "delta_stops": 0.00010451670542599434,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 2595,
+          "density": 0.9449283309700899,
+          "in_range": true,
+          "new_stops": 0.9999190045633253,
+          "new_state": "supported",
+          "approved_stops": 0.9996587189051898,
+          "approved_state": "supported",
+          "delta_stops": 0.0002602856581355173,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "kind": "lost",
+      "lost_id": "WO-09",
+      "lost_role": "backup",
+      "survivor_ids": [
+        "WO-01",
+        "WO-02",
+        "WO-03",
+        "WO-04",
+        "WO-05",
+        "WO-06",
+        "WO-07",
+        "WO-08",
+        "WO-10",
+        "WO-11"
+      ],
+      "ok": true,
+      "knots": [
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.08075079282731264
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.09324813342964086
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.10575689940442615
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 42110,
+          "density": 0.10399524386185323,
+          "in_range": true,
+          "new_stops": -2.8542661150041018,
+          "new_state": "supported",
+          "approved_stops": -2.8500297258634175,
+          "approved_state": "supported",
+          "delta_stops": 0.004236389140684249,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 25785,
+          "density": 0.12025282621384403,
+          "in_range": true,
+          "new_stops": -2.853640265087519,
+          "new_state": "supported",
+          "approved_stops": -2.8499847231684106,
+          "approved_state": "supported",
+          "delta_stops": 0.0036555419191084404,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 15825,
+          "density": 0.1364968973030191,
+          "in_range": true,
+          "new_stops": -2.853268033649348,
+          "new_state": "supported",
+          "approved_stops": -2.850014774747528,
+          "approved_state": "supported",
+          "delta_stops": 0.003253258901819933,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 14840,
+          "density": 0.5600011534465206,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.000007209040753242135,
+          "approved_state": "supported",
+          "delta_stops": 0.000007209040753242135,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 7771,
+          "density": 0.6474749783362616,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": -0.00013525223642374407,
+          "approved_state": "supported",
+          "delta_stops": 0.00013525223642374407,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 4108,
+          "density": 0.7350501525231439,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.00023882153878041458,
+          "approved_state": "supported",
+          "delta_stops": 0.00023882153878041458,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 13064,
+          "density": 0.6160028546456672,
+          "in_range": true,
+          "new_stops": 0.35001649684026964,
+          "new_state": "supported",
+          "approved_stops": 0.35001784153541954,
+          "approved_state": "supported",
+          "delta_stops": 0.0000013446951498963244,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 6716,
+          "density": 0.7122777553791932,
+          "in_range": true,
+          "new_stops": 0.3501581052476458,
+          "new_state": "supported",
+          "approved_stops": 0.3501500290767203,
+          "approved_state": "supported",
+          "delta_stops": 0.000008076170925463977,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 3494,
+          "density": 0.8084617010287566,
+          "in_range": true,
+          "new_stops": 0.3498197620429824,
+          "new_state": "supported",
+          "approved_stops": 0.34981762394645993,
+          "approved_state": "supported",
+          "delta_stops": 0.0000021380965224415682,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 18472,
+          "density": 0.4639914293600857,
+          "in_range": true,
+          "new_stops": -0.6000572072601535,
+          "new_state": "supported",
+          "approved_stops": -0.6000535664994646,
+          "approved_state": "supported",
+          "delta_stops": 0.0000036407606889277133,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 9987,
+          "density": 0.5364957442256305,
+          "in_range": true,
+          "new_stops": -0.5999671005795413,
+          "new_state": "supported",
+          "approved_stops": -0.6000230041857809,
+          "approved_state": "supported",
+          "delta_stops": 0.00005590360623963786,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 5437,
+          "density": 0.6090402023436193,
+          "in_range": true,
+          "new_stops": -0.5999582044412547,
+          "new_state": "supported",
+          "approved_stops": -0.5998085602684792,
+          "approved_state": "supported",
+          "delta_stops": 0.00014964417277552045,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 10316,
+          "density": 0.7200045168248876,
+          "in_range": true,
+          "new_stops": 0.9999731345152054,
+          "new_state": "supported",
+          "approved_stops": 1.0000282301555474,
+          "approved_state": "supported",
+          "delta_stops": 0.000055095640342006647,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 5131,
+          "density": 0.8324729371386554,
+          "in_range": true,
+          "new_stops": 0.9997491975575763,
+          "new_state": "supported",
+          "approved_stops": 0.9998537142630023,
+          "approved_state": "supported",
+          "delta_stops": 0.00010451670542599434,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 2595,
+          "density": 0.9449283309700899,
+          "in_range": true,
+          "new_stops": 0.9999190045633253,
+          "new_state": "supported",
+          "approved_stops": 0.9996587189051898,
+          "approved_state": "supported",
+          "delta_stops": 0.0002602856581355173,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "kind": "lost",
+      "lost_id": "WO-10",
+      "lost_role": "backup",
+      "survivor_ids": [
+        "WO-01",
+        "WO-02",
+        "WO-03",
+        "WO-04",
+        "WO-05",
+        "WO-06",
+        "WO-07",
+        "WO-08",
+        "WO-09",
+        "WO-11"
+      ],
+      "ok": true,
+      "knots": [
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.5600040957536101
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.6474984046967812
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.7349956172795122
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 42110,
+          "density": 0.10399524386185323,
+          "in_range": true,
+          "new_stops": -2.8500300507473506,
+          "new_state": "supported",
+          "approved_stops": -2.8500297258634175,
+          "approved_state": "supported",
+          "delta_stops": 3.2488393308938157e-7,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 25785,
+          "density": 0.12025282621384403,
+          "in_range": true,
+          "new_stops": -2.8499890723856764,
+          "new_state": "supported",
+          "approved_stops": -2.8499847231684106,
+          "approved_state": "supported",
+          "delta_stops": 0.000004349217265886551,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 15825,
+          "density": 0.1364968973030191,
+          "in_range": true,
+          "new_stops": -2.85004999546141,
+          "new_state": "supported",
+          "approved_stops": -2.850014774747528,
+          "approved_state": "supported",
+          "delta_stops": 0.000035220713881845,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 14840,
+          "density": 0.5600011534465206,
+          "in_range": true,
+          "new_stops": -0.00001838908451445853,
+          "new_state": "supported",
+          "approved_stops": 0.000007209040753242135,
+          "approved_state": "supported",
+          "delta_stops": 0.000025598125267700667,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 7771,
+          "density": 0.6474749783362616,
+          "in_range": true,
+          "new_stops": -0.00012663503345122784,
+          "new_state": "supported",
+          "approved_stops": -0.00013525223642374407,
+          "approved_state": "supported",
+          "delta_stops": 0.000008617202972516225,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 4108,
+          "density": 0.7350501525231439,
+          "in_range": true,
+          "new_stops": 0.0002597741984946033,
+          "new_state": "supported",
+          "approved_stops": 0.00023882153878041458,
+          "approved_state": "supported",
+          "delta_stops": 0.000020952659714188713,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 13064,
+          "density": 0.6160028546456672,
+          "in_range": true,
+          "new_stops": 0.3500073021683952,
+          "new_state": "supported",
+          "approved_stops": 0.35001784153541954,
+          "approved_state": "supported",
+          "delta_stops": 0.000010539367024331447,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 6716,
+          "density": 0.7122777553791932,
+          "in_range": true,
+          "new_stops": 0.3500948308955243,
+          "new_state": "supported",
+          "approved_stops": 0.3501500290767203,
+          "approved_state": "supported",
+          "delta_stops": 0.0000551981811960367,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 3494,
+          "density": 0.8084617010287566,
+          "in_range": true,
+          "new_stops": 0.34994971602961655,
+          "new_state": "supported",
+          "approved_stops": 0.34981762394645993,
+          "approved_state": "supported",
+          "delta_stops": 0.0001320920831566208,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 18472,
+          "density": 0.4639914293600857,
+          "in_range": true,
+          "new_stops": -0.6000682400095362,
+          "new_state": "supported",
+          "approved_stops": -0.6000535664994646,
+          "approved_state": "supported",
+          "delta_stops": 0.000014673510071561147,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 9987,
+          "density": 0.5364957442256305,
+          "in_range": true,
+          "new_stops": -0.6000430843770915,
+          "new_state": "supported",
+          "approved_stops": -0.6000230041857809,
+          "approved_state": "supported",
+          "delta_stops": 0.000020080191310611895,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 5437,
+          "density": 0.6090402023436193,
+          "in_range": true,
+          "new_stops": -0.599802378407539,
+          "new_state": "supported",
+          "approved_stops": -0.5998085602684792,
+          "approved_state": "supported",
+          "delta_stops": 0.0000061818609401465,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 10316,
+          "density": 0.7200045168248876,
+          "in_range": true,
+          "new_stops": 0.9999731345152054,
+          "new_state": "supported",
+          "approved_stops": 1.0000282301555474,
+          "approved_state": "supported",
+          "delta_stops": 0.000055095640342006647,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 5131,
+          "density": 0.8324729371386554,
+          "in_range": true,
+          "new_stops": 0.9997491975575763,
+          "new_state": "supported",
+          "approved_stops": 0.9998537142630023,
+          "approved_state": "supported",
+          "delta_stops": 0.00010451670542599434,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 2595,
+          "density": 0.9449283309700899,
+          "in_range": true,
+          "new_stops": 0.9999190045633253,
+          "new_state": "supported",
+          "approved_stops": 0.9996587189051898,
+          "approved_state": "supported",
+          "delta_stops": 0.0002602856581355173,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "kind": "lost",
+      "lost_id": "WO-11",
+      "lost_role": "backup",
+      "survivor_ids": [
+        "WO-01",
+        "WO-02",
+        "WO-03",
+        "WO-04",
+        "WO-05",
+        "WO-06",
+        "WO-07",
+        "WO-08",
+        "WO-09",
+        "WO-10"
+      ],
+      "ok": true,
+      "knots": [
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "EDGE-LOW",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "DUP-ZERO",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "EDGE-HIGH",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 42110,
+          "density": 0.10399524386185323,
+          "in_range": true,
+          "new_stops": -2.8500300507473506,
+          "new_state": "supported",
+          "approved_stops": -2.8500297258634175,
+          "approved_state": "supported",
+          "delta_stops": 3.2488393308938157e-7,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 25785,
+          "density": 0.12025282621384403,
+          "in_range": true,
+          "new_stops": -2.8499890723856764,
+          "new_state": "supported",
+          "approved_stops": -2.8499847231684106,
+          "approved_state": "supported",
+          "delta_stops": 0.000004349217265886551,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-EDGE-LOW 低边保护坐标(设计-2.85停)",
+          "x": 64,
+          "y": 140,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 15825,
+          "density": 0.1364968973030191,
+          "in_range": true,
+          "new_stops": -2.85004999546141,
+          "new_state": "supported",
+          "approved_stops": -2.850014774747528,
+          "approved_state": "supported",
+          "delta_stops": 0.000035220713881845,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 14840,
+          "density": 0.5600011534465206,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.000007209040753242135,
+          "approved_state": "supported",
+          "delta_stops": 0.000007209040753242135,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 7771,
+          "density": 0.6474749783362616,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": -0.00013525223642374407,
+          "approved_state": "supported",
+          "delta_stops": 0.00013525223642374407,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-ZERO 零档保护坐标(设计0停)",
+          "x": 150,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 4108,
+          "density": 0.7350501525231439,
+          "in_range": true,
+          "new_stops": 0,
+          "new_state": "supported",
+          "approved_stops": 0.00023882153878041458,
+          "approved_state": "supported",
+          "delta_stops": 0.00023882153878041458,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 13064,
+          "density": 0.6160028546456672,
+          "in_range": true,
+          "new_stops": 0.35001649684026964,
+          "new_state": "supported",
+          "approved_stops": 0.35001784153541954,
+          "approved_state": "supported",
+          "delta_stops": 0.0000013446951498963244,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 6716,
+          "density": 0.7122777553791932,
+          "in_range": true,
+          "new_stops": 0.3501581052476458,
+          "new_state": "supported",
+          "approved_stops": 0.3501500290767203,
+          "approved_state": "supported",
+          "delta_stops": 0.000008076170925463977,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-PLUS 零档上侧保护坐标(设计+0.35停)",
+          "x": 200,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 3494,
+          "density": 0.8084617010287566,
+          "in_range": true,
+          "new_stops": 0.3498197620429824,
+          "new_state": "supported",
+          "approved_stops": 0.34981762394645993,
+          "approved_state": "supported",
+          "delta_stops": 0.0000021380965224415682,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 18472,
+          "density": 0.4639914293600857,
+          "in_range": true,
+          "new_stops": -0.6000572072601535,
+          "new_state": "supported",
+          "approved_stops": -0.6000535664994646,
+          "approved_state": "supported",
+          "delta_stops": 0.0000036407606889277133,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 9987,
+          "density": 0.5364957442256305,
+          "in_range": true,
+          "new_stops": -0.5999671005795413,
+          "new_state": "supported",
+          "approved_stops": -0.6000230041857809,
+          "approved_state": "supported",
+          "delta_stops": 0.00005590360623963786,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-DUP-MINUS 零档下侧保护坐标(设计-0.6停)",
+          "x": 250,
+          "y": 180,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 5437,
+          "density": 0.6090402023436193,
+          "in_range": true,
+          "new_stops": -0.5999582044412547,
+          "new_state": "supported",
+          "approved_stops": -0.5998085602684792,
+          "approved_state": "supported",
+          "delta_stops": 0.00014964417277552045,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 10316,
+          "density": 0.7200045168248876,
+          "in_range": true,
+          "new_stops": 0.9999731345152054,
+          "new_state": "supported",
+          "approved_stops": 1.0000282301555474,
+          "approved_state": "supported",
+          "delta_stops": 0.000055095640342006647,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 5131,
+          "density": 0.8324729371386554,
+          "in_range": true,
+          "new_stops": 0.9997491975575763,
+          "new_state": "supported",
+          "approved_stops": 0.9998537142630023,
+          "approved_state": "supported",
+          "delta_stops": 0.00010451670542599434,
+          "tolerance_stops": 0.03,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "P-MID 中部保护坐标(设计+1.0停)",
+          "x": 360,
+          "y": 120,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 2595,
+          "density": 0.9449283309700899,
+          "in_range": true,
+          "new_stops": 0.9999190045633253,
+          "new_state": "supported",
+          "approved_stops": 0.9996587189051898,
+          "approved_state": "supported",
+          "delta_stops": 0.0002602856581355173,
+          "tolerance_stops": 0.04,
+          "tol_ok": true,
+          "pass": true
+        }
+      ],
+      "failures": []
+    }
+  ],
+  "subsets_evaluated": 32,
+  "notes": [
+    "全部候选备阶都纳入后仍无合格名单；MaxRosterScenarios 给出造成失败的丢阶与受影响坐标/颜色。"
+  ]
+}

@@ -1,0 +1,3081 @@
+{
+  "work_order_name": "workorder-stock-sample",
+  "feasible": false,
+  "min_backup_count": 0,
+  "chosen_backup_ids": null,
+  "chosen_backup_in_workorder_order": null,
+  "roster_ids": null,
+  "tied_min_backup_sets": null,
+  "confirmed_ids": [
+    "STOCK-A",
+    "STOCK-B",
+    "STOCK-C",
+    "STOCK-D",
+    "STOCK-E"
+  ],
+  "candidate_ids_in_workorder_order": [
+    "STOCK-F"
+  ],
+  "block_readings": [
+    {
+      "id": "STOCK-A",
+      "label": "样例块A（已确认 -3 停）",
+      "role": "confirmed",
+      "group": "stops:-3",
+      "order": 1,
+      "stops": -3,
+      "area": {
+        "x": 24,
+        "y": 0,
+        "width": 20,
+        "height": 16
+      },
+      "pixels": 320,
+      "accepted": [
+        320,
+        320,
+        320
+      ],
+      "median_transmission": [
+        0.6820461538461539,
+        0.4202461538461538,
+        0.2591230769230769
+      ],
+      "base_relative_density": [
+        0.08000008816346917,
+        0.09249959623128727,
+        0.10500784787214044
+      ]
+    },
+    {
+      "id": "STOCK-B",
+      "label": "样例块B（已确认 -1.5 停）",
+      "role": "confirmed",
+      "group": "stops:-1.5",
+      "order": 2,
+      "stops": -1.5,
+      "area": {
+        "x": 49,
+        "y": 0,
+        "width": 20,
+        "height": 16
+      },
+      "pixels": 320,
+      "accepted": [
+        320,
+        320,
+        320
+      ],
+      "median_transmission": [
+        0.39247692307692306,
+        0.2218153846153846,
+        0.12546153846153846
+      ],
+      "base_relative_density": [
+        0.3199997262705695,
+        0.370011679090111,
+        0.42000333114444843
+      ]
+    },
+    {
+      "id": "STOCK-C",
+      "label": "样例块C（已确认 0 停）",
+      "role": "confirmed",
+      "group": "stops:0",
+      "order": 3,
+      "stops": 0,
+      "area": {
+        "x": 74,
+        "y": 0,
+        "width": 20,
+        "height": 16
+      },
+      "pixels": 320,
+      "accepted": [
+        320,
+        320,
+        320
+      ],
+      "median_transmission": [
+        0.22584615384615384,
+        0.11709230769230769,
+        0.06073846153846154
+      ],
+      "base_relative_density": [
+        0.5600011534465206,
+        0.6474749783362616,
+        0.7350501525231439
+      ]
+    },
+    {
+      "id": "STOCK-D",
+      "label": "样例块D（已确认 1.5 停）",
+      "role": "confirmed",
+      "group": "stops:1.5",
+      "order": 4,
+      "stops": 1.5,
+      "area": {
+        "x": 99,
+        "y": 0,
+        "width": 20,
+        "height": 16
+      },
+      "pixels": 320,
+      "accepted": [
+        320,
+        320,
+        320
+      ],
+      "median_transmission": [
+        0.12995384615384614,
+        0.0618,
+        0.029415384615384614
+      ],
+      "base_relative_density": [
+        0.8000247148439273,
+        0.9250148685459834,
+        1.049939408580662
+      ]
+    },
+    {
+      "id": "STOCK-E",
+      "label": "样例块E（已确认 3 停）",
+      "role": "confirmed",
+      "group": "stops:3",
+      "order": 5,
+      "stops": 3,
+      "area": {
+        "x": 124,
+        "y": 0,
+        "width": 20,
+        "height": 16
+      },
+      "pixels": 320,
+      "accepted": [
+        320,
+        320,
+        320
+      ],
+      "median_transmission": [
+        0.07478461538461538,
+        0.032615384615384616,
+        0.014246153846153846
+      ],
+      "base_relative_density": [
+        1.0400015879520301,
+        1.2025808393489033,
+        1.3648163098388089
+      ]
+    },
+    {
+      "id": "STOCK-F",
+      "label": "样例块F（唯一留验/可选备阶 0.7 停）",
+      "role": "backup",
+      "group": "stops:0.7",
+      "order": 6,
+      "stops": 0.7,
+      "area": {
+        "x": 149,
+        "y": 0,
+        "width": 20,
+        "height": 16
+      },
+      "pixels": 320,
+      "accepted": [
+        320,
+        320,
+        320
+      ],
+      "median_transmission": [
+        0.1745076923076923,
+        0.0868923076923077,
+        0.04330769230769231
+      ],
+      "base_relative_density": [
+        0.6719992769443742,
+        0.7770220122339073,
+        0.881948897333378
+      ]
+    }
+  ],
+  "base_median_transmission": [
+    0.82,
+    0.52,
+    0.33
+  ],
+  "chosen_roster_scenarios": null,
+  "max_roster_scenarios": [
+    {
+      "kind": "intact",
+      "survivor_ids": [
+        "STOCK-A",
+        "STOCK-B",
+        "STOCK-C",
+        "STOCK-D",
+        "STOCK-E",
+        "STOCK-F"
+      ],
+      "ok": false,
+      "knots": [
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 4278,
+          "density": 1.1120408667445596,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.112041 高于本标尺最高节点密度 1.040002（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 1911,
+          "density": 1.2856305541942086,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.285631 高于本标尺最高节点密度 1.202581（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 905,
+          "density": 1.4592710237724502,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.459271 高于本标尺最高节点密度 1.364816（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 52487,
+          "density": 0.008001372448445473,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.008001 低于本标尺最低节点密度 0.080000（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 33248,
+          "density": 0.00924618319982509,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.009246 低于本标尺最低节点密度 0.092500（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 21098,
+          "density": 0.010492101052147871,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.010492 低于本标尺最低节点密度 0.105008（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 35646,
+          "density": 0.1766701608154045,
+          "in_range": true,
+          "new_stops": -2.3958111348768196,
+          "new_state": "supported",
+          "approved_stops": -2.3958114949037217,
+          "approved_state": "supported",
+          "delta_stops": 3.600269020687108e-7,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 21278,
+          "density": 0.20426391473466673,
+          "in_range": true,
+          "new_stops": -2.395894852476191,
+          "new_state": "supported",
+          "approved_stops": -2.3958707311639635,
+          "approved_state": "supported",
+          "delta_stops": 0.000024121312227620706,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 0,
+          "density": 0,
+          "in_range": false,
+          "new_stops": 0,
+          "new_state": "clipped",
+          "approved_stops": 0,
+          "approved_state": "",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "场景像素触及扫描黑白界限（Clipped），无法测得密度"
+        }
+      ],
+      "failures": [
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 4278,
+          "density": 1.1120408667445596,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.112041 高于本标尺最高节点密度 1.040002（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 1911,
+          "density": 1.2856305541942086,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.285631 高于本标尺最高节点密度 1.202581（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 905,
+          "density": 1.4592710237724502,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.459271 高于本标尺最高节点密度 1.364816（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 52487,
+          "density": 0.008001372448445473,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.008001 低于本标尺最低节点密度 0.080000（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 33248,
+          "density": 0.00924618319982509,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.009246 低于本标尺最低节点密度 0.092500（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 21098,
+          "density": 0.010492101052147871,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.010492 低于本标尺最低节点密度 0.105008（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 0,
+          "density": 0,
+          "in_range": false,
+          "new_stops": 0,
+          "new_state": "clipped",
+          "approved_stops": 0,
+          "approved_state": "",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "场景像素触及扫描黑白界限（Clipped），无法测得密度"
+        }
+      ]
+    },
+    {
+      "kind": "lost",
+      "lost_id": "STOCK-A",
+      "lost_role": "confirmed",
+      "survivor_ids": [
+        "STOCK-B",
+        "STOCK-C",
+        "STOCK-D",
+        "STOCK-E",
+        "STOCK-F"
+      ],
+      "ok": false,
+      "knots": [
+        [
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 4278,
+          "density": 1.1120408667445596,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.112041 高于本标尺最高节点密度 1.040002（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 1911,
+          "density": 1.2856305541942086,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.285631 高于本标尺最高节点密度 1.202581（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 905,
+          "density": 1.4592710237724502,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.459271 高于本标尺最高节点密度 1.364816（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 52487,
+          "density": 0.008001372448445473,
+          "in_range": false,
+          "new_stops": -1.5,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 1.5,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 0.008001 低于本标尺最低节点密度 0.320000（低密界外，换算被钳到 -1.500 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 33248,
+          "density": 0.00924618319982509,
+          "in_range": false,
+          "new_stops": -1.5,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 1.5,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 0.009246 低于本标尺最低节点密度 0.370012（低密界外，换算被钳到 -1.500 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 21098,
+          "density": 0.010492101052147871,
+          "in_range": false,
+          "new_stops": -1.5,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 1.5,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 0.010492 低于本标尺最低节点密度 0.420003（低密界外，换算被钳到 -1.500 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 35646,
+          "density": 0.1766701608154045,
+          "in_range": false,
+          "new_stops": -1.5,
+          "new_state": "below",
+          "approved_stops": -2.3958114949037217,
+          "approved_state": "supported",
+          "delta_stops": 0.8958114949037217,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 0.176670 低于本标尺最低节点密度 0.320000（低密界外，换算被钳到 -1.500 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 21278,
+          "density": 0.20426391473466673,
+          "in_range": false,
+          "new_stops": -1.5,
+          "new_state": "below",
+          "approved_stops": -2.3958707311639635,
+          "approved_state": "supported",
+          "delta_stops": 0.8958707311639635,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 0.204264 低于本标尺最低节点密度 0.370012（低密界外，换算被钳到 -1.500 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 0,
+          "density": 0,
+          "in_range": false,
+          "new_stops": 0,
+          "new_state": "clipped",
+          "approved_stops": 0,
+          "approved_state": "",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "场景像素触及扫描黑白界限（Clipped），无法测得密度"
+        }
+      ],
+      "failures": [
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 4278,
+          "density": 1.1120408667445596,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.112041 高于本标尺最高节点密度 1.040002（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 1911,
+          "density": 1.2856305541942086,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.285631 高于本标尺最高节点密度 1.202581（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 905,
+          "density": 1.4592710237724502,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.459271 高于本标尺最高节点密度 1.364816（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 52487,
+          "density": 0.008001372448445473,
+          "in_range": false,
+          "new_stops": -1.5,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 1.5,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 0.008001 低于本标尺最低节点密度 0.320000（低密界外，换算被钳到 -1.500 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 33248,
+          "density": 0.00924618319982509,
+          "in_range": false,
+          "new_stops": -1.5,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 1.5,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 0.009246 低于本标尺最低节点密度 0.370012（低密界外，换算被钳到 -1.500 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 21098,
+          "density": 0.010492101052147871,
+          "in_range": false,
+          "new_stops": -1.5,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 1.5,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 0.010492 低于本标尺最低节点密度 0.420003（低密界外，换算被钳到 -1.500 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 35646,
+          "density": 0.1766701608154045,
+          "in_range": false,
+          "new_stops": -1.5,
+          "new_state": "below",
+          "approved_stops": -2.3958114949037217,
+          "approved_state": "supported",
+          "delta_stops": 0.8958114949037217,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 0.176670 低于本标尺最低节点密度 0.320000（低密界外，换算被钳到 -1.500 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 21278,
+          "density": 0.20426391473466673,
+          "in_range": false,
+          "new_stops": -1.5,
+          "new_state": "below",
+          "approved_stops": -2.3958707311639635,
+          "approved_state": "supported",
+          "delta_stops": 0.8958707311639635,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 0.204264 低于本标尺最低节点密度 0.370012（低密界外，换算被钳到 -1.500 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 0,
+          "density": 0,
+          "in_range": false,
+          "new_stops": 0,
+          "new_state": "clipped",
+          "approved_stops": 0,
+          "approved_state": "",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "场景像素触及扫描黑白界限（Clipped），无法测得密度"
+        }
+      ]
+    },
+    {
+      "kind": "lost",
+      "lost_id": "STOCK-B",
+      "lost_role": "confirmed",
+      "survivor_ids": [
+        "STOCK-A",
+        "STOCK-C",
+        "STOCK-D",
+        "STOCK-E",
+        "STOCK-F"
+      ],
+      "ok": false,
+      "knots": [
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 4278,
+          "density": 1.1120408667445596,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.112041 高于本标尺最高节点密度 1.040002（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 1911,
+          "density": 1.2856305541942086,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.285631 高于本标尺最高节点密度 1.202581（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 905,
+          "density": 1.4592710237724502,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.459271 高于本标尺最高节点密度 1.364816（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 52487,
+          "density": 0.008001372448445473,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.008001 低于本标尺最低节点密度 0.080000（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 33248,
+          "density": 0.00924618319982509,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.009246 低于本标尺最低节点密度 0.092500（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 21098,
+          "density": 0.010492101052147871,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.010492 低于本标尺最低节点密度 0.105008（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 35646,
+          "density": 0.1766701608154045,
+          "in_range": true,
+          "new_stops": -2.3958133868207354,
+          "new_state": "supported",
+          "approved_stops": -2.3958114949037217,
+          "approved_state": "supported",
+          "delta_stops": 0.0000018919170137188246,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 21278,
+          "density": 0.20426391473466673,
+          "in_range": true,
+          "new_stops": -2.3958417502441267,
+          "new_state": "supported",
+          "approved_stops": -2.3958707311639635,
+          "approved_state": "supported",
+          "delta_stops": 0.0000289809198368296,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 0,
+          "density": 0,
+          "in_range": false,
+          "new_stops": 0,
+          "new_state": "clipped",
+          "approved_stops": 0,
+          "approved_state": "",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "场景像素触及扫描黑白界限（Clipped），无法测得密度"
+        }
+      ],
+      "failures": [
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 4278,
+          "density": 1.1120408667445596,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.112041 高于本标尺最高节点密度 1.040002（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 1911,
+          "density": 1.2856305541942086,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.285631 高于本标尺最高节点密度 1.202581（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 905,
+          "density": 1.4592710237724502,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.459271 高于本标尺最高节点密度 1.364816（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 52487,
+          "density": 0.008001372448445473,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.008001 低于本标尺最低节点密度 0.080000（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 33248,
+          "density": 0.00924618319982509,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.009246 低于本标尺最低节点密度 0.092500（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 21098,
+          "density": 0.010492101052147871,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.010492 低于本标尺最低节点密度 0.105008（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 0,
+          "density": 0,
+          "in_range": false,
+          "new_stops": 0,
+          "new_state": "clipped",
+          "approved_stops": 0,
+          "approved_state": "",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "场景像素触及扫描黑白界限（Clipped），无法测得密度"
+        }
+      ]
+    },
+    {
+      "kind": "lost",
+      "lost_id": "STOCK-C",
+      "lost_role": "confirmed",
+      "survivor_ids": [
+        "STOCK-A",
+        "STOCK-B",
+        "STOCK-D",
+        "STOCK-E",
+        "STOCK-F"
+      ],
+      "ok": false,
+      "knots": [
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 4278,
+          "density": 1.1120408667445596,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.112041 高于本标尺最高节点密度 1.040002（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 1911,
+          "density": 1.2856305541942086,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.285631 高于本标尺最高节点密度 1.202581（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 905,
+          "density": 1.4592710237724502,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.459271 高于本标尺最高节点密度 1.364816（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 52487,
+          "density": 0.008001372448445473,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.008001 低于本标尺最低节点密度 0.080000（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 33248,
+          "density": 0.00924618319982509,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.009246 低于本标尺最低节点密度 0.092500（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 21098,
+          "density": 0.010492101052147871,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.010492 低于本标尺最低节点密度 0.105008（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 35646,
+          "density": 0.1766701608154045,
+          "in_range": true,
+          "new_stops": -2.3958111348768196,
+          "new_state": "supported",
+          "approved_stops": -2.3958114949037217,
+          "approved_state": "supported",
+          "delta_stops": 3.600269020687108e-7,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 21278,
+          "density": 0.20426391473466673,
+          "in_range": true,
+          "new_stops": -2.395894852476191,
+          "new_state": "supported",
+          "approved_stops": -2.3958707311639635,
+          "approved_state": "supported",
+          "delta_stops": 0.000024121312227620706,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 0,
+          "density": 0,
+          "in_range": false,
+          "new_stops": 0,
+          "new_state": "clipped",
+          "approved_stops": 0,
+          "approved_state": "",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "场景像素触及扫描黑白界限（Clipped），无法测得密度"
+        }
+      ],
+      "failures": [
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 4278,
+          "density": 1.1120408667445596,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.112041 高于本标尺最高节点密度 1.040002（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 1911,
+          "density": 1.2856305541942086,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.285631 高于本标尺最高节点密度 1.202581（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 905,
+          "density": 1.4592710237724502,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.459271 高于本标尺最高节点密度 1.364816（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 52487,
+          "density": 0.008001372448445473,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.008001 低于本标尺最低节点密度 0.080000（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 33248,
+          "density": 0.00924618319982509,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.009246 低于本标尺最低节点密度 0.092500（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 21098,
+          "density": 0.010492101052147871,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.010492 低于本标尺最低节点密度 0.105008（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 0,
+          "density": 0,
+          "in_range": false,
+          "new_stops": 0,
+          "new_state": "clipped",
+          "approved_stops": 0,
+          "approved_state": "",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "场景像素触及扫描黑白界限（Clipped），无法测得密度"
+        }
+      ]
+    },
+    {
+      "kind": "lost",
+      "lost_id": "STOCK-D",
+      "lost_role": "confirmed",
+      "survivor_ids": [
+        "STOCK-A",
+        "STOCK-B",
+        "STOCK-C",
+        "STOCK-E",
+        "STOCK-F"
+      ],
+      "ok": false,
+      "knots": [
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 4278,
+          "density": 1.1120408667445596,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.112041 高于本标尺最高节点密度 1.040002（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 1911,
+          "density": 1.2856305541942086,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.285631 高于本标尺最高节点密度 1.202581（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 905,
+          "density": 1.4592710237724502,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.459271 高于本标尺最高节点密度 1.364816（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 52487,
+          "density": 0.008001372448445473,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.008001 低于本标尺最低节点密度 0.080000（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 33248,
+          "density": 0.00924618319982509,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.009246 低于本标尺最低节点密度 0.092500（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 21098,
+          "density": 0.010492101052147871,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.010492 低于本标尺最低节点密度 0.105008（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 35646,
+          "density": 0.1766701608154045,
+          "in_range": true,
+          "new_stops": -2.3958111348768196,
+          "new_state": "supported",
+          "approved_stops": -2.3958114949037217,
+          "approved_state": "supported",
+          "delta_stops": 3.600269020687108e-7,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 21278,
+          "density": 0.20426391473466673,
+          "in_range": true,
+          "new_stops": -2.395894852476191,
+          "new_state": "supported",
+          "approved_stops": -2.3958707311639635,
+          "approved_state": "supported",
+          "delta_stops": 0.000024121312227620706,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 0,
+          "density": 0,
+          "in_range": false,
+          "new_stops": 0,
+          "new_state": "clipped",
+          "approved_stops": 0,
+          "approved_state": "",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "场景像素触及扫描黑白界限（Clipped），无法测得密度"
+        }
+      ],
+      "failures": [
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 4278,
+          "density": 1.1120408667445596,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.112041 高于本标尺最高节点密度 1.040002（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 1911,
+          "density": 1.2856305541942086,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.285631 高于本标尺最高节点密度 1.202581（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 905,
+          "density": 1.4592710237724502,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.459271 高于本标尺最高节点密度 1.364816（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 52487,
+          "density": 0.008001372448445473,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.008001 低于本标尺最低节点密度 0.080000（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 33248,
+          "density": 0.00924618319982509,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.009246 低于本标尺最低节点密度 0.092500（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 21098,
+          "density": 0.010492101052147871,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.010492 低于本标尺最低节点密度 0.105008（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 0,
+          "density": 0,
+          "in_range": false,
+          "new_stops": 0,
+          "new_state": "clipped",
+          "approved_stops": 0,
+          "approved_state": "",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "场景像素触及扫描黑白界限（Clipped），无法测得密度"
+        }
+      ]
+    },
+    {
+      "kind": "lost",
+      "lost_id": "STOCK-E",
+      "lost_role": "confirmed",
+      "survivor_ids": [
+        "STOCK-A",
+        "STOCK-B",
+        "STOCK-C",
+        "STOCK-D",
+        "STOCK-F"
+      ],
+      "ok": false,
+      "knots": [
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.6719992769443742
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          }
+        ],
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.7770220122339073
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          }
+        ],
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:0.7",
+            "stops": 0.7,
+            "density": 0.881948897333378
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 4278,
+          "density": 1.1120408667445596,
+          "in_range": false,
+          "new_stops": 1.5,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 1.5,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 1.112041 高于本标尺最高节点密度 0.800025（高密界外，换算被钳到 1.500 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 1911,
+          "density": 1.2856305541942086,
+          "in_range": false,
+          "new_stops": 1.5,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 1.5,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 1.285631 高于本标尺最高节点密度 0.925015（高密界外，换算被钳到 1.500 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 905,
+          "density": 1.4592710237724502,
+          "in_range": false,
+          "new_stops": 1.5,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 1.5,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 1.459271 高于本标尺最高节点密度 1.049939（高密界外，换算被钳到 1.500 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 52487,
+          "density": 0.008001372448445473,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.008001 低于本标尺最低节点密度 0.080000（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 33248,
+          "density": 0.00924618319982509,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.009246 低于本标尺最低节点密度 0.092500（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 21098,
+          "density": 0.010492101052147871,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.010492 低于本标尺最低节点密度 0.105008（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 35646,
+          "density": 0.1766701608154045,
+          "in_range": true,
+          "new_stops": -2.3958111348768196,
+          "new_state": "supported",
+          "approved_stops": -2.3958114949037217,
+          "approved_state": "supported",
+          "delta_stops": 3.600269020687108e-7,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 21278,
+          "density": 0.20426391473466673,
+          "in_range": true,
+          "new_stops": -2.395894852476191,
+          "new_state": "supported",
+          "approved_stops": -2.3958707311639635,
+          "approved_state": "supported",
+          "delta_stops": 0.000024121312227620706,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 0,
+          "density": 0,
+          "in_range": false,
+          "new_stops": 0,
+          "new_state": "clipped",
+          "approved_stops": 0,
+          "approved_state": "",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "场景像素触及扫描黑白界限（Clipped），无法测得密度"
+        }
+      ],
+      "failures": [
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 4278,
+          "density": 1.1120408667445596,
+          "in_range": false,
+          "new_stops": 1.5,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 1.5,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 1.112041 高于本标尺最高节点密度 0.800025（高密界外，换算被钳到 1.500 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 1911,
+          "density": 1.2856305541942086,
+          "in_range": false,
+          "new_stops": 1.5,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 1.5,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 1.285631 高于本标尺最高节点密度 0.925015（高密界外，换算被钳到 1.500 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 905,
+          "density": 1.4592710237724502,
+          "in_range": false,
+          "new_stops": 1.5,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 1.5,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "密度 1.459271 高于本标尺最高节点密度 1.049939（高密界外，换算被钳到 1.500 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 52487,
+          "density": 0.008001372448445473,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.008001 低于本标尺最低节点密度 0.080000（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 33248,
+          "density": 0.00924618319982509,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.009246 低于本标尺最低节点密度 0.092500（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 21098,
+          "density": 0.010492101052147871,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.010492 低于本标尺最低节点密度 0.105008（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 0,
+          "density": 0,
+          "in_range": false,
+          "new_stops": 0,
+          "new_state": "clipped",
+          "approved_stops": 0,
+          "approved_state": "",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "场景像素触及扫描黑白界限（Clipped），无法测得密度"
+        }
+      ]
+    },
+    {
+      "kind": "lost",
+      "lost_id": "STOCK-F",
+      "lost_role": "backup",
+      "survivor_ids": [
+        "STOCK-A",
+        "STOCK-B",
+        "STOCK-C",
+        "STOCK-D",
+        "STOCK-E"
+      ],
+      "ok": false,
+      "knots": [
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.08000008816346917
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.3199997262705695
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.5600011534465206
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.8000247148439273
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.0400015879520301
+          }
+        ],
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.09249959623128727
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.370011679090111
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.6474749783362616
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 0.9250148685459834
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.2025808393489033
+          }
+        ],
+        [
+          {
+            "label": "stops:-3",
+            "stops": -3,
+            "density": 0.10500784787214044
+          },
+          {
+            "label": "stops:-1.5",
+            "stops": -1.5,
+            "density": 0.42000333114444843
+          },
+          {
+            "label": "stops:0",
+            "stops": 0,
+            "density": 0.7350501525231439
+          },
+          {
+            "label": "stops:1.5",
+            "stops": 1.5,
+            "density": 1.049939408580662
+          },
+          {
+            "label": "stops:3",
+            "stops": 3,
+            "density": 1.3648163098388089
+          }
+        ]
+      ],
+      "checks": [
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 4278,
+          "density": 1.1120408667445596,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.112041 高于本标尺最高节点密度 1.040002（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 1911,
+          "density": 1.2856305541942086,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.285631 高于本标尺最高节点密度 1.202581（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 905,
+          "density": 1.4592710237724502,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.459271 高于本标尺最高节点密度 1.364816（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 52487,
+          "density": 0.008001372448445473,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.008001 低于本标尺最低节点密度 0.080000（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 33248,
+          "density": 0.00924618319982509,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.009246 低于本标尺最低节点密度 0.092500（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 21098,
+          "density": 0.010492101052147871,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.010492 低于本标尺最低节点密度 0.105008（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 35646,
+          "density": 0.1766701608154045,
+          "in_range": true,
+          "new_stops": -2.3958111348768196,
+          "new_state": "supported",
+          "approved_stops": -2.3958114949037217,
+          "approved_state": "supported",
+          "delta_stops": 3.600269020687108e-7,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 21278,
+          "density": 0.20426391473466673,
+          "in_range": true,
+          "new_stops": -2.395894852476191,
+          "new_state": "supported",
+          "approved_stops": -2.3958707311639635,
+          "approved_state": "supported",
+          "delta_stops": 0.000024121312227620706,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": true
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 0,
+          "density": 0,
+          "in_range": false,
+          "new_stops": 0,
+          "new_state": "clipped",
+          "approved_stops": 0,
+          "approved_state": "",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "场景像素触及扫描黑白界限（Clipped），无法测得密度"
+        }
+      ],
+      "failures": [
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 4278,
+          "density": 1.1120408667445596,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.112041 高于本标尺最高节点密度 1.040002（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 1911,
+          "density": 1.2856305541942086,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.285631 高于本标尺最高节点密度 1.202581（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-HIGH 高密度斑块中心(设计+3.45停)",
+          "x": 171,
+          "y": 84,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 905,
+          "density": 1.4592710237724502,
+          "in_range": false,
+          "new_stops": 3,
+          "new_state": "above",
+          "approved_stops": 3,
+          "approved_state": "above",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 1.459271 高于本标尺最高节点密度 1.364816（高密界外，换算被钳到 3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 0,
+          "channel_name": "R",
+          "raw": 52487,
+          "density": 0.008001372448445473,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.008001 低于本标尺最低节点密度 0.080000（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 1,
+          "channel_name": "G",
+          "raw": 33248,
+          "density": 0.00924618319982509,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.009246 低于本标尺最低节点密度 0.092500（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-LOW  低密度角(设计-3.45停)",
+          "x": 215,
+          "y": 40,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 21098,
+          "density": 0.010492101052147871,
+          "in_range": false,
+          "new_stops": -3,
+          "new_state": "below",
+          "approved_stops": -3,
+          "approved_state": "below",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": true,
+          "pass": false,
+          "reason": "密度 0.010492 低于本标尺最低节点密度 0.105008（低密界外，换算被钳到 -3.000 停）"
+        },
+        {
+          "name": "STOCK-P-CLIP B通道触黑位角(原始码0)",
+          "x": 12,
+          "y": 130,
+          "channel": 2,
+          "channel_name": "B",
+          "raw": 0,
+          "density": 0,
+          "in_range": false,
+          "new_stops": 0,
+          "new_state": "clipped",
+          "approved_stops": 0,
+          "approved_state": "",
+          "delta_stops": 0,
+          "tolerance_stops": 0.1,
+          "tol_ok": false,
+          "pass": false,
+          "reason": "场景像素触及扫描黑白界限（Clipped），无法测得密度"
+        }
+      ]
+    }
+  ],
+  "subsets_evaluated": 2,
+  "notes": [
+    "全部候选备阶都纳入后仍无合格名单；MaxRosterScenarios 给出造成失败的丢阶与受影响坐标/颜色。"
+  ]
+}

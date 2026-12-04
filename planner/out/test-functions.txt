@@ -1,0 +1,4 @@
+--- PASS: TestDemoCanonicalSelection (0.19s)
+--- PASS: TestDemoTightHasNoRosterDiagnostics (0.11s)
+--- PASS: TestSingleBackupRejectionTable (0.15s)
+--- PASS: TestTrapContrasts (0.13s)
