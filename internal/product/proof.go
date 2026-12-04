@@ -6,6 +6,7 @@ import (
 	"image"
 	"image/png"
 	"local/density-wedge/internal/film"
+	"local/density-wedge/internal/scale"
 	"local/density-wedge/internal/webkit"
 	"math"
 )
@@ -80,6 +81,10 @@ func checks() map[string]webkit.Check {
 			in := sample()
 			in.Steps[0].Stops, in.Steps[1].Stops = in.Steps[1].Stops, in.Steps[0].Stops
 			return p.Call("POST", endpoint, in, nil, 422)
+		},
+		"commission": func(p webkit.Probe) error {
+			_ = p
+			return scale.AcceptanceCheck()
 		},
 	}
 }
