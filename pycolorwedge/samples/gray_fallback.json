@@ -1,0 +1,84 @@
+{
+  "black": 160,
+  "white": 65160,
+  "base_transmission": [
+    0.82,
+    0.52,
+    0.33
+  ],
+  "base_uncertainty": [
+    0.0001,
+    0.0001,
+    0.0001
+  ],
+  "scan_uncertainty": 0.0001,
+  "density_error": 0.0005,
+  "numeric_tolerance": 0.02,
+  "width_limits": [
+    1.1,
+    1.1,
+    1.1
+  ],
+  "gray_steps": [
+    {
+      "label": "A",
+      "stops": -3.0,
+      "transmission": [
+        0.6820462923041901,
+        0.42024576313851936,
+        0.25912775942132366
+      ],
+      "holdout": false
+    },
+    {
+      "label": "B",
+      "stops": -1.5,
+      "transmission": [
+        0.3924766757045634,
+        0.22182134977682819,
+        0.1254625007857852
+      ],
+      "holdout": false
+    },
+    {
+      "label": "C",
+      "stops": 0.0,
+      "transmission": [
+        0.2258467536737296,
+        0.11708556167072014,
+        0.060745476048475536
+      ],
+      "holdout": false
+    },
+    {
+      "label": "D",
+      "stops": 1.5,
+      "transmission": [
+        0.1299612417818113,
+        0.06180211582672495,
+        0.029411280958413603
+      ],
+      "holdout": false
+    },
+    {
+      "label": "E",
+      "stops": 3.0,
+      "transmission": [
+        0.07478488882718459,
+        0.03262145619116999,
+        0.014240129535316245
+      ],
+      "holdout": false
+    },
+    {
+      "label": "F",
+      "stops": 0.7,
+      "transmission": [
+        0.17450740177058235,
+        0.08689671194415678,
+        0.04330259666763369
+      ],
+      "holdout": true
+    }
+  ]
+}
