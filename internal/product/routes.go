@@ -9,7 +9,14 @@ import (
 const endpoint = "/api/density-wedge"
 
 func Routes() webkit.Routes {
-	return webkit.Routes{Path: endpoint, BodyLimit: 10 << 20, Sample: func() any { return sample() }, Work: work, Checks: checks()}
+	checks := checks()
+	for name, check := range tempChecks() {
+		checks[name] = check
+	}
+	return webkit.Routes{
+		Path: endpoint, BodyLimit: 10 << 20, Sample: func() any { return sample() },
+		Work: work, Checks: checks, Extra: tempExtraRoutes(),
+	}
 }
 func work(w http.ResponseWriter, r *http.Request) {
 	var in film.Input

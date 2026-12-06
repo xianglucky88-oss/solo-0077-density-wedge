@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双药温对比验收台</title>
+<link rel="stylesheet" href="/css/core.css">
+<link rel="stylesheet" href="/css/workbench.css">
+<link rel="stylesheet" href="/css/compare.css">
+<script type="module" src="/js/compare.js"></script>
+</head>
+<body class="tool">
+<header>
+  <h1>同卷两药温 · 双份标尺对齐与温差判读</h1>
+  <div class="actions">
+    <a class="navlink" href="/">返回单份校正台</a>
+    <button id="accept-all" type="button">运行全部验收工单</button>
+  </div>
+</header>
+<main class="compare-main">
+  <section class="panel controls-panel">
+    <h2>验收工单</h2>
+    <label class="scenario">场景
+      <select id="scenario">
+        <option value="pair">P-017 歧义配对：两张污损标签共对 B-04（不得重复计数）</option>
+        <option value="shoulder">S-SHOULDER 肩部段：所有有效对齐都超限</option>
+        <option value="partial">S-PARTIAL 过渡段：只在部分对齐下超限</option>
+        <option value="conflict">X-CONFLICT 变体：没有完整配对</option>
+        <option value="record-conflict">X-RECORD 变体：候选记录偏移互斥</option>
+        <option value="within">S-WITHIN 对照：所有对齐均未超限</option>
+      </select>
+    </label>
+    <div class="actions">
+      <button id="run" type="button">载入并比对</button>
+      <button id="download-wo" type="button">下载工单 JSON</button>
+    </div>
+    <output id="status" aria-live="polite"></output>
+    <div id="acceptance"></div>
+    <details class="controls">
+      <summary>查看工单 JSON</summary>
+      <textarea id="source" spellcheck="false"></textarea>
+    </details>
+    <p class="hint">偏移约定：δ = 第一份记录停数 − 第二份记录停数（同一实际曝光）；第二份读数换算到第一份刻度为 s₁ = s₂ + δ，并保留完整配对支持的全部 δ 范围。控制斑只用于对齐，不进入阶梯拟合。</p>
+  </section>
+
+  <section class="panel" id="result-panel">
+    <div id="banner"></div>
+
+    <h2>一、控制斑配对与全部可行偏移范围</h2>
+    <div id="pairing"></div>
+
+    <h2>二、检查段逐色反差判读</h2>
+    <div id="segments"></div>
+
+    <h2>三、场景取样点（统一第一份曝光刻度）</h2>
+    <div id="scene"></div>
+
+    <h2>四、两份原片（尺外读数仍可按原片核对）</h2>
+    <div class="scan-grid">
+      <figure>
+        <figcaption id="cap-first"></figcaption>
+        <canvas id="scan-first" width="760" height="280"></canvas>
+        <div class="actions"><button type="button" data-download="first">下载第一份原片 PNG</button></div>
+      </figure>
+      <figure>
+        <figcaption id="cap-second"></figcaption>
+        <canvas id="scan-second" width="760" height="280"></canvas>
+        <div class="actions"><button type="button" data-download="second">下载第二份原片 PNG</button></div>
+      </figure>
+    </div>
+    <p class="hint">框色：蓝＝拟合阶梯阶，橙＝片基，绿＝控制斑/实物斑，紫＝场景取样点。污损标签只影响工单候选，不影响实物取样。</p>
+  </section>
+</main>
+</body>
+</html>

@@ -33,6 +33,32 @@
     {
       "workflow_id": "bad-curve",
       "command": "./build/workbench -check bad-curve"
+    },
+    {
+      "workflow_id": "temp-pair",
+      "command": "./build/workbench -check temp-pair"
+    },
+    {
+      "workflow_id": "temp-shoulder",
+      "command": "./build/workbench -check temp-shoulder"
+    },
+    {
+      "workflow_id": "temp-partial",
+      "command": "./build/workbench -check temp-partial"
+    },
+    {
+      "workflow_id": "temp-conflict",
+      "command": "./build/workbench -check temp-conflict"
+    },
+    {
+      "workflow_id": "temp-record-conflict",
+      "command": "./build/workbench -check temp-record-conflict"
+    },
+    {
+      "workflow_id": "temp-within",
+      "command": "./build/workbench -check temp-within"
     }
-  ]
+  ],
+  "acceptance_command": "./build/workbench -accept",
+  "compare_page": "/compare.html"
 }

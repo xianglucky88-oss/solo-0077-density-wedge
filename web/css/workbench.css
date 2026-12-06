@@ -15,4 +15,6 @@ figcaption { margin:.7rem 0; }
 button,select { padding:.42rem .65rem; border:1px solid var(--line); border-radius:.3rem; background:#382b25; color:inherit; }
 .import,details { display:block; margin:.6rem 0; }
 #coverage,#status { margin-top:.7rem; }
+.navlink { display:inline-block; padding:.42rem .65rem; border:1px solid var(--line); border-radius:.3rem; background:#382b25; color:inherit; text-decoration:none; font-size:.95rem; }
+.navlink:hover { border-color:var(--accent); color:#ffd1a5; }
 @media(max-width:850px) { main { grid-template-columns:1fr; } header { align-items:start; flex-direction:column; } }

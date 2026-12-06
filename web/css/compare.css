@@ -1,0 +1,39 @@
+/* 双药温对比验收台 */
+.compare-main { display:grid; grid-template-columns:minmax(20rem,26rem) minmax(0,1fr); gap:1.4rem; padding-top:1.2rem; align-items:start; }
+.panel { border:1px solid var(--line); background:#171413; padding:1rem 1.1rem; border-radius:.4rem; min-width:0; }
+.controls-panel { position:sticky; top:1rem; }
+.navlink { color:#ffd1a5; text-decoration:none; border:1px solid var(--line); border-radius:.3rem; padding:.42rem .65rem; background:#382b25; }
+.navlink:hover { border-color:var(--accent); }
+.scenario { display:block; margin:.7rem 0; font-size:.95rem; }
+.scenario select { width:100%; margin-top:.35rem; }
+.hint { color:#c9b3a3; font-size:.82rem; line-height:1.55; margin:.7rem 0 0; }
+#status { margin:.7rem 0; }
+#acceptance { margin-top:.8rem; }
+.accept-row { display:flex; gap:.5rem; align-items:baseline; padding:.35rem 0; border-bottom:1px dashed var(--line); font-size:.9rem; }
+.badge { display:inline-block; padding:.12rem .55rem; border-radius:999px; font-size:.8rem; font-weight:600; white-space:nowrap; }
+.badge-complete, .badge-exceed { background:#5a2430; color:#ffb3bf; border:1px solid #e84461; }
+.badge-within { background:#1d3d31; color:#a9e3c6; border:1px solid #1c9a6b; }
+.badge-alignment-dependent { background:#4a3a17; color:#ffd98a; border:1px solid #f7a93f; }
+.badge-out-of-ruler, .badge-conflict, .badge-fail { background:#4a1f1f; color:#ffb0a8; border:1px solid #e84461; }
+.badge-pass { background:#1d3d31; color:#a9e3c6; border:1px solid #1c9a6b; }
+.badge-muted { background:#2c2420; color:#cdb8a8; border:1px solid var(--line); }
+.banner { padding:.8rem 1rem; border-radius:.4rem; margin-bottom:1rem; font-size:1.02rem; }
+.banner-complete { background:#1d3d31; border:1px solid #1c9a6b; color:#d8f5e7; }
+.banner-conflict { background:#4a1f1f; border:1px solid #e84461; color:#ffd7d2; }
+.callout { border-left:4px solid #f7a93f; background:#2c2420; padding:.55rem .8rem; margin:.5rem 0; border-radius:0 .3rem .3rem 0; font-size:.88rem; }
+.conflict-box { border-left:4px solid #e84461; background:#2e1a1a; padding:.5rem .8rem; margin:.45rem 0; border-radius:0 .3rem .3rem 0; font-size:.88rem; }
+.section-block { margin-bottom:1.3rem; }
+table { font-size:.86rem; }
+table code { color:#ffd1a5; }
+.win-list { list-style:none; margin:.3rem 0 0; padding:0; display:flex; flex-wrap:wrap; gap:.35rem; }
+.win-list li { font-size:.78rem; padding:.1rem .45rem; border-radius:.3rem; border:1px solid var(--line); }
+.win-exceed { border-color:#e84461 !important; color:#ffb3bf; }
+.win-within { border-color:#1c9a6b !important; color:#a9e3c6; }
+.win-out-of-ruler { border-color:#f7a93f !important; color:#ffd98a; }
+.scan-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(22rem,1fr)); gap:1rem; }
+.scan-grid figure { border:1px solid var(--line); background:#0f0d0c; padding:.6rem; }
+.scan-grid canvas { display:block; width:100%; height:auto; border:1px solid #3a2e28; image-rendering:auto; }
+.scan-grid figcaption { font-size:.85rem; color:#e7d2c1; margin-bottom:.4rem; }
+details summary { cursor:pointer; color:#ffd1a5; }
+#source { min-height:10rem; font-family:ui-monospace,Menlo,monospace; font-size:.78rem; }
+@media(max-width:1000px) { .compare-main { grid-template-columns:1fr; } .controls-panel { position:static; } }
